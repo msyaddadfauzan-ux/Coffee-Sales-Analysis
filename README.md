@@ -1,4 +1,4 @@
-# Data Analyst Portfolio
+# Rumwala Sales Analyst Portfolio
 
 Welcome to my Data Analyst Portfolio.
 
