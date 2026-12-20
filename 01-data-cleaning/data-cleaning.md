@@ -63,7 +63,7 @@ The original sales data contained inconsistent formatting, non-standard category
 
 The full portfolio presentation contains the cleaning workflow, before-and-after examples, formulas, and validation details.
 
-[Open the full portfolio PDF](.documentation/rumwala-coffee/Rumwala_Coffee_Data_Cleaning_Portfolio.pdf)
+[Open the full portfolio PDF](./01-data-cleaning/documentation/rumwala-coffee/Rumwala_Coffee_Data_Cleaning_Portfolio.pdf)
 
 ## Author
 
