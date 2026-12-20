@@ -13,8 +13,8 @@ The original sales data contained inconsistent formatting, non-standard category
 | Dataset | Description | Initial records |
 |---|---|---:|
 | [orders(raw)](./data/raw/orders%28raw%29.csv) | Transaction-level data | 1,365 |
-| `order_details` | Items within each transaction | 2,376 |
-| `master_menu` | Menu information and pricing | 23 menu items |
+| [order_details(raw)](./data/raw/order_details%28raw%29.csv) | Items within each transaction | 2,376 |
+| [master_menu(raw)](.data/raw/master_menu%28raw%29.csv) | Menu information and pricing | 23 menu items |
 
 **Period:** January–November 2026  
 **Total sales recorded in `orders`:** IDR 55,056,000
