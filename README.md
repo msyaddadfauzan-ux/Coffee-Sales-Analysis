@@ -1,4 +1,4 @@
-# Rumwala Sales Analyst Portfolio
+# Coffee Sales Analyst Portfolio
 
 Welcome to my Data Analyst Portfolio.
 
