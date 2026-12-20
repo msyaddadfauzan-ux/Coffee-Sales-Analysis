@@ -1,0 +1,24 @@
+﻿category;item_name;default_price
+Espresso Based;Espresso;10000
+Espresso Based;Americano Hot;15000
+Espresso Based;Americano Cold;16000
+Espresso Based;Latte Hot;16000
+Espresso Based;Latte Cold;17000
+Manual Brew;V60;19000
+Manual Brew;Japanese;20000
+Signature Coffee;Kopi Susu Arja;20000
+Signature Coffee;Kopi Susu Narika;22000
+Signature Coffee;Kopi Susu Jajaka;22000
+Signature Coffee;Kopi Susu Mojang;22000
+Signature Coffee;Kopi Susu Aksara;22000
+Signature Coffee;Kopi Susu Ragnala;24000
+Non Coffee Based;Matcha Latte Hot;17000
+Non Coffee Based;Matcha Cold;18000
+Non Coffee Based;Chocolate Hot;17000
+Non Coffee Based;Chocolate Cold;18000
+Non Coffee Based;Red Velvet Hot;17000
+Non Coffee Based;Red Velvet Cold;18000
+Non Coffee Based;Cotton Candy Hot;17000
+Non Coffee Based;Cotton Candy Cold;18000
+Mocktail;Kopi Tenggeul;20000
+Mocktail;Kopi Sunkiss;20000
