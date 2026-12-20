@@ -1,0 +1,24 @@
+﻿item_id;category;item_name;default_price;;;;;;;;;;
+ITEM-001;Espresso Based;Espresso;10000;;;;;;;;;;
+ITEM-002;Espresso Based;Americano Hot;15000;;;;;;;;;;
+ITEM-003;Espresso Based;Americano Cold;16000;;;;;;;;;;
+ITEM-004;Espresso Based;Latte Hot;16000;;;;;;;;;;
+ITEM-005;Espresso Based;Latte Cold;17000;;;;;;;;;;
+ITEM-006;Manual Brew;V60;19000;;;;;;;;;;
+ITEM-007;Manual Brew;Japanese;20000;;;;;;;;;;
+ITEM-008;Signature Coffee;Kopi Susu Arja;20000;;;;;;;;;;
+ITEM-009;Signature Coffee;Kopi Susu Narika;22000;;;;;;;;;;
+ITEM-010;Signature Coffee;Kopi Susu Jajaka;22000;;;;;;;;;;
+ITEM-011;Signature Coffee;Kopi Susu Mojang;22000;;;;;;;;;;
+ITEM-012;Signature Coffee;Kopi Susu Aksara;22000;;;;;;;;;;
+ITEM-013;Signature Coffee;Kopi Susu Ragnala;24000;;;;;;;;;;
+ITEM-014;Non Coffee Based;Matcha Latte Hot;17000;;;;;;;;;;
+ITEM-015;Non Coffee Based;Matcha Cold;18000;;;;;;;;;;
+ITEM-016;Non Coffee Based;Chocolate Hot;17000;;;;;;;;;;
+ITEM-017;Non Coffee Based;Chocolate Cold;18000;;;;;;;;;;
+ITEM-018;Non Coffee Based;Red Velvet Hot;17000;;;;;;;;;;
+ITEM-019;Non Coffee Based;Red Velvet Cold;18000;;;;;;;;;;
+ITEM-020;Non Coffee Based;Cotton Candy Hot;17000;;;;;;;;;;
+ITEM-021;Non Coffee Based;Cotton Candy Cold;18000;;;;;;;;;;0
+ITEM-022;Mocktail;Kopi Tenggeul;20000;;;;;;;;;;
+ITEM-023;Mocktail;Kopi Sunkiss;20000;;;;;;;;;;
