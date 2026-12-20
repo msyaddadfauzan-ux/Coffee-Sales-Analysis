@@ -23,9 +23,9 @@ The original sales data contained inconsistent formatting, non-standard category
 
 | Dataset | Description | Final records |
 |---|---|---:|
-| [orders(cleaning)](./data/cleaning/orders_cleaned.csv) | Cleaned transaction-level data | 1,365 |
-| [order_details(cleaning)](./data/cleaning/order_details_cleaned.csv) | Cleaned transaction detail records | 2,368 |
-| [master_menu(cleaning)](./data/cleaning/master_menu_cleaned.csv) | Cleaned menu information and pricing | 23 menu items |
+| [orders(cleaning)](./data/clean/orders%28clean%29.csv) | Cleaned transaction-level data | 1,365 |
+| [order_details(cleaning)](./data/clean/order_details%28clean%29.csv) | Cleaned transaction detail records | 2,368 |
+| [master_menu(cleaning)](./data/clean/master_menu%28clean%29.csv) | Cleaned menu information and pricing | 23 menu items |
 
 ## Tools
 
