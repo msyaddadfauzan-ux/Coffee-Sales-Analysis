@@ -16,7 +16,7 @@ Projects focused on data preparation, transformation, standardization, and valid
 **Tools:** Microsoft Excel
 
 ### Projects
-- [View Project](./01-data-cleaning/README.md/)
+- [View Project](./01-data-cleaning/data-cleaning.md/)
 
 </details>
 
