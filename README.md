@@ -16,7 +16,7 @@ Projects focused on data preparation, transformation, standardization, and valid
 **Tools:** Microsoft Excel
 
 ### Projects
-- [Rumwala Coffee – Data Cleaning](./01-data-cleaning/rumwala-coffee/)
+- [View Project](./01-data-cleaning/rumwala-coffee/)
 
 </details>
 
