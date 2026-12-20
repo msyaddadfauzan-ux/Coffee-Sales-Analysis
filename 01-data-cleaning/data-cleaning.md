@@ -12,7 +12,7 @@ The original sales data contained inconsistent formatting, non-standard category
 
 | Dataset | Description | Initial records |
 |---|---|---:|
-| [orders(raw)](./data/rumwala-coffee/raw/orders%28raw%29.csv) | Transaction-level data | 1,365 |
+| [orders(raw)](01-data-cleaning/data/raw/orders(raw).csv) | Transaction-level data | 1,365 |
 | `order_details` | Items within each transaction | 2,376 |
 | `master_menu` | Menu information and pricing | 23 menu items |
 
