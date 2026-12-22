@@ -28,7 +28,7 @@ Projects focused on exploring datasets, answering business questions, identifyin
 **Tools:** PostgreSQL, SQL
 
 ### Projects
-- More projects coming soon.
+- [View Project](./02-data-analytics-sql/README.md)
 
 </details>
 
