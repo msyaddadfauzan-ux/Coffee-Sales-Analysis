@@ -100,8 +100,7 @@ SELECT
 
 **Business Objective**
 
-Analyze monthly sales performance to identify revenue trends and
-understand changes in business performance over time.
+Analyze monthly sales performance to identify revenue trends, evaluate changes in average transaction value, and measure month-over-month revenue growth.
 
 **Business Questions**
 
@@ -135,15 +134,28 @@ ORDER BY monthly_sales.month;
 ```
 
 **Query Results**
-
-Add the monthly revenue, average transaction value, previous-month
-revenue, and MoM growth results here.
+| Month | Monthly Revenue | Average Order Value | Previous Month Revenue | MoM Growth |
+|:---|---:|---:|---:|---:|
+| January 2026 | 6,343,000 | 40,401.3 | - | - |
+| February 2026 | 5,222,000 | 41,776.0 | 6,343,000 | -17.67% |
+| March 2026 | 3,940,000 | 37,884.6 | 5,222,000 | -24.55% |
+| April 2026 | 5,385,000 | 39,595.6 | 3,940,000 | 36.68% |
+| May 2026 | 5,835,000 | 41,091.5 | 5,385,000 | 8.36% |
+| June 2026 | 4,239,000 | 40,759.6 | 5,835,000 | -27.35% |
+| July 2026 | 4,746,000 | 40,913.8 | 4,239,000 | 11.96% |
+| August 2026 | 4,441,000 | 41,120.4 | 4,746,000 | -6.43% |
+| September 2026 | 5,259,000 | 39,246.3 | 4,441,000 | 18.42% |
+| October 2026 | 4,421,000 | 40,559.6 | 5,259,000 | -15.93% |
+| November 2026 | 5,225,000 | 40,192.3 | 4,421,000 | 18.19% |.
 
 **Key Insights**
-
-To be completed based on the query results, focusing on monthly revenue
-movements, changes in average transaction value, and significant
-month-over-month growth or decline.
+- Revenue Fluctuation: Monthly revenue fluctuated throughout the analysis period, with no consistent upward or downward trend.
+- Highest Revenue: January recorded the highest monthly revenue at Rp6,343,000.
+- Lowest Revenue: March recorded the lowest monthly revenue at Rp3,940,000.
+- Strongest Monthly Growth: April experienced the highest month-over-month revenue growth at 36.68%, following the decline in March.
+- Largest Monthly Decline: June recorded the steepest revenue decline at 27.35% compared to May.
+- Average Order Value: Monthly average order value remained relatively stable, ranging from Rp37,884.60 to Rp41,776.00, despite fluctuations in total revenue.
+- November Recovery: Revenue increased by 18.19% in November compared to October, reaching Rp5,225,000.
 
 ### 3.3 Product Performance Analysis
 
@@ -174,16 +186,39 @@ ORDER BY product_revenue DESC;
 ```
 
 **Query Results**
-
-  Product           Quantity Sold   Product Revenue   Revenue Contribution
-  --------------- --------------- ----------------- ----------------------
-  To be updated     To be updated     To be updated          To be updated
+| Product Name | Items Sold | Product Revenue | Revenue Contribution (%) |
+|:---|---:|---:|---:|
+| Kopi Susu Ragnala | 294 | 7,056,000 | 12.82 |
+| Kopi Susu Narika | 317 | 6,974,000 | 12.67 |
+| Kopi Susu Aksara | 305 | 6,710,000 | 12.19 |
+| Kopi Susu Mojang | 303 | 6,666,000 | 12.11 |
+| Kopi Susu Jajaka | 283 | 6,226,000 | 11.31 |
+| Kopi Susu Arja | 287 | 5,740,000 | 10.43 |
+| Matcha Cold | 86 | 1,548,000 | 2.81 |
+| Matcha Latte Hot | 84 | 1,428,000 | 2.59 |
+| Cotton Candy Hot | 82 | 1,394,000 | 2.53 |
+| Cotton Candy Cold | 76 | 1,368,000 | 2.48 |
+| Chocolate Hot | 80 | 1,360,000 | 2.47 |
+| Chocolate Cold | 64 | 1,152,000 | 2.09 |
+| Red Velvet Cold | 64 | 1,152,000 | 2.09 |
+| Red Velvet Hot | 62 | 1,054,000 | 1.91 |
+| Americano Cold | 49 | 784,000 | 1.42 |
+| Latte Hot | 48 | 768,000 | 1.39 |
+| Kopi Sunkiss | 36 | 720,000 | 1.31 |
+| Americano Hot | 46 | 690,000 | 1.25 |
+| Latte Cold | 40 | 680,000 | 1.24 |
+| Kopi Tenggeul | 29 | 580,000 | 1.05 |
+| Espresso | 40 | 400,000 | 0.73 |
+| Japanese | 17 | 340,000 | 0.62 |
+| V60 | 14 | 266,000 | 0.48 |
 
 **Key Insights**
 
-To be completed based on the query results, focusing on best-selling
-products, highest revenue contributors, and differences between sales
-volume and revenue contribution.
+- **Top Revenue Contributor:** Kopi Susu Ragnala generated the highest product revenue at 7,056,000, contributing 12.82% of total revenue.
+- **Best-Selling Product by Quantity:** Kopi Susu Narika recorded the highest sales volume with 317 items sold.
+- **Signature Coffee Dominance:** The six leading products were all signature coffee variants, collectively contributing 71.53% of total revenue.
+- **Revenue Concentration:** The top five products accounted for 61.10% of total revenue, indicating that a substantial portion of sales came from a relatively small group of products.
+- **Lowest Sales Volume:** V60 recorded the lowest sales quantity with 14 items sold, generating 266,000 in revenue.
 
 ### 3.4 Category Performance Analysis
 
@@ -216,14 +251,20 @@ GROUP BY mm.category;
 
 **Query Results**
 
-Add category-level quantity, revenue, revenue contribution, and average
-subtotal results here.
+| Category | Items Sold | Total Revenue (Rp) | Revenue Contribution (%) | Average Revenue (Rp) |
+|:---|---:|---:|---:|---:|
+| Espresso Based | 223 | 3,322,000 | 6.0 | 16,777.8 |
+| Manual Brew | 31 | 606,000 | 1.1 | 21,642.9 |
+| Mocktail | 65 | 1,300,000 | 2.4 | 23,636.4 |
+| Non Coffee Based | 598 | 10,456,000 | 19.0 | 19,691.1 |
+| Signature Coffee | 1,789 | 39,372,000 | 71.5 | 25,303.3 |
 
 **Key Insights**
 
-To be completed based on the query results, focusing on category-level
-sales volume, revenue contribution, and average transaction-detail
-subtotal.
+- **Signature Coffee dominates category performance**, generating Rp39,372,000 or 71.5% of total revenue, with 1,789 items sold.
+- **Non Coffee Based ranks second**, contributing Rp10,456,000 (19.0%) of total revenue and recording 598 items sold.
+- **Manual Brew has the lowest sales volume and revenue**, with 31 items sold and Rp606,000 in revenue.
+- **Signature Coffee also records the highest average revenue per item**, at Rp25,303.3, while Espresso Based has the lowest average at Rp16,777.8.
 
 ### 3.5 Sales Time Analysis
 
