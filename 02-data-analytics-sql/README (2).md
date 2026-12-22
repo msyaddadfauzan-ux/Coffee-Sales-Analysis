@@ -295,28 +295,57 @@ WHERE order_time IS NOT NULL
 GROUP BY order_hour
 ORDER BY order_hour ASC;
 ```
+**Query Results**
+| Order Hour | Total Revenue (Rp) | Average Order Value (Rp) | Revenue Contribution (%) |
+|---:|---:|---:|---:|
+| 08:00 | 1,545,000 | 34,333.0 | 2.8 |
+| 09:00 | 2,105,000 | 38,272.0 | 3.8 |
+| 10:00 | 2,486,000 | 40,754.0 | 4.5 |
+| 11:00 | 1,664,000 | 40,585.0 | 3.0 |
+| 12:00 | 1,877,000 | 39,104.0 | 3.4 |
+| 13:00 | 2,312,000 | 43,622.0 | 4.2 |
+| 14:00 | 3,024,000 | 39,272.0 | 5.5 |
+| 15:00 | 4,115,000 | 42,864.0 | 7.5 |
+| 16:00 | 3,110,000 | 37,469.0 | 5.7 |
+| 17:00 | 4,543,000 | 39,163.0 | 8.3 |
+| 18:00 | 5,888,000 | 41,464.0 | 10.8 |
+| 19:00 | 6,839,000 | 39,531.0 | 12.5 |
+| 20:00 | 6,275,000 | 41,013.0 | 11.5 |
+| 21:00 | 5,594,000 | 42,378.0 | 10.2 |
+| 22:00 | 3,350,000 | 40,853.0 | 6.1 |
 
 **SQL Query --- Transaction Distribution by Day**
 
 ``` sql
-SELECT
-    TO_CHAR(order_date, 'FMDay') AS day,
-    COUNT(order_id) AS total_transaction
-FROM orders
-GROUP BY TO_CHAR(order_date, 'FMDay'), EXTRACT(DOW FROM order_date)
-ORDER BY EXTRACT(DOW FROM order_date) ASC;
+select
+    to_char(order_date, 'FMDay') as day,
+    count(order_id) as total_transaction,
+    sum(total_amount) as total_revenue
+from orders
+group by to_char(order_date, 'FMDay'), extract(dow from order_date)
+order by extract(dow from order_date) asc;
 ```
 
 **Query Results**
 
-Present hourly revenue, AOV, and revenue contribution in a table or
-chart. Present transaction counts by day of the week separately.
+| Day | Total Transactions | Total Revenue (Rp) |
+|:---|---:|---:|
+| Sunday | 278 | 11,358,000 |
+| Monday | 203 | 8,341,000 |
+| Tuesday | 177 | 6,742,000 |
+| Wednesday | 169 | 6,647,000 |
+| Thursday | 178 | 7,332,000 |
+| Friday | 165 | 6,869,000 |
+| Saturday | 195 | 7,767,000 |
 
 **Key Insights**
 
-To be completed based on the query results, focusing on peak revenue
-hours, hourly purchasing value, and days with the highest transaction
-activity.
+- **Evening hours drive the highest revenue:** 19:00 records the highest hourly revenue at Rp6,839,000 (12.5%). Overall, the 18:00–21:00 period contributes 45.0% of hourly revenue.
+- **Sales activity increases in the afternoon:** Revenue generally rises from 15:00 onward, indicating stronger customer activity toward the evening.
+- **Sunday is the strongest sales day:** It records 278 transactions and Rp11,358,000 in revenue, the highest among all days.
+- **Weekday sales are relatively lower:** Wednesday generates the lowest daily revenue at Rp6,647,000, while Friday records the fewest transactions at 165.
+- **Highest AOV does not coincide with peak revenue:** 13:00 records the highest AOV at Rp43,622, suggesting that transaction value and total revenue peak at different times.
+- **Morning hours show the lowest sales activity:** 08:00 generates the lowest hourly revenue at Rp1,545,000, contributing 2.8% of hourly revenue.
 
 **Data Consideration**
 
