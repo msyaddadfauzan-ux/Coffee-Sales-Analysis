@@ -380,6 +380,12 @@ SELECT
 FROM orders
 GROUP BY order_type;
 ```
+**Query Result**
+| Sales Channel | Transactions | Total Revenue (Rp) | Revenue Contribution (%) |
+|:---|---:|---:|---:|
+| ShopeeFood | 218 | 9,271,000 | 16.8 |
+| GoFood | 369 | 14,946,000 | 27.1 |
+| Offline | 778 | 30,839,000 | 56.0 |
 
 **SQL Query --- Popular Products by Channel**
 
@@ -459,14 +465,19 @@ ORDER BY order_type, total DESC;
 
 **Query Results**
 
-Present transaction count, revenue, AOV, and payment distribution
-grouped by sales channel and payment method.
+| Sales Channel | Payment Method | Transactions | Revenue (Rp) | AOV (Rp) | Payment Distribution (%) |
+|:---|:---|---:|---:|---:|---:|
+| GoFood | GoFood | 369 | 14,946,000 | 40,504.1 | 100.00 |
+| Offline | Cash | 392 | 15,837,000 | 40,400.5 | 50.58 |
+| Offline | QRIS | 383 | 14,854,000 | 38,783.3 | 49.42 |
+| ShopeeFood | ShopeeFood | 218 | 9,271,000 | 42,527.5 | 100.00 |
 
 **Key Insights**
 
-To be completed based on the query results, focusing on frequently used
-payment methods, revenue contribution, and payment preferences across
-channels.
+- **Cash is the most frequently used offline payment method**, accounting for 392 transactions (50.58%), slightly higher than QRIS with 383 transactions (49.42%).
+- **Offline payment preferences are nearly evenly distributed** between Cash and QRIS, indicating that both payment methods play an important role in in-store transactions.
+- **ShopeeFood records the highest AOV**, at Rp42,527.5, followed by GoFood at Rp40,504.1 and Offline Cash at Rp40,400.5.
+- **GoFood and ShopeeFood transactions are recorded under their respective platform names**, each representing 100% of transactions within their sales channel.
 
 **Data Consideration**
 
