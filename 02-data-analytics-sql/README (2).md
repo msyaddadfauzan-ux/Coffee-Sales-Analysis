@@ -84,25 +84,17 @@ SELECT
 ```
 
 **Query Results**
-
-  Metric                             Result
-  ------------------------- ---------------
-  Total Revenue                Rp55,056,000
-  Total Transactions                  1,365
-  Total Items Sold                    2,706
-  Average Order Value              Rp40,333
-  Highest Transaction         To be updated
-  Lowest Transaction          To be updated
-  Average Items per Order     To be updated
+| Total Revenue | Total Transactions | Total Items Sold | Average Order Value | Highest Transaction | Lowest Transaction | Average Items per Order |
+|---:|---:|---:|---:|---:|---:|---:|
+| Rp55,056,000 | 1,365 | 2,706 | Rp40,334.10 | Rp140,000 | Rp10,000 | 1.98 |
 
 **Key Insights**
 
--   Rumwala Coffee generated total revenue of Rp55,056,000 across 1,365
-    transactions during the analysis period.
--   The average order value was approximately Rp40,333 per transaction.
--   A total of 2,706 items were sold during the period.
--   Additional insights will be added after reviewing the complete query
-    results.
+- Revenue Generation: Rumwala Coffee generated Rp55,056,000 in total revenue from 1,365 transactions during the analysis period.
+- Average Transaction Value: The average order value reached Rp40,334.10 per transaction.
+- Sales Volume: A total of 2,706 items were sold throughout the analysis period.
+- Transaction Value Range: Transaction values ranged from Rp10,000 to Rp140,000, indicating differences in customer spending.
+- Purchasing Behavior: Customers purchased an average of 1.98 items per transaction, suggesting that the typical transaction involved approximately two items.
 
 ### 3.2 Monthly Sales Trend & Growth Analysis
 
