@@ -387,7 +387,7 @@ GROUP BY order_type;
 | GoFood | 369 | 14,946,000 | 27.1 |
 | Offline | 778 | 30,839,000 | 56.0 |
 
-**SQL Query --- Popular Products by Channel**
+**SQL Query --- Top 3 Products by Channel**
 
 ``` sql
 SELECT
@@ -413,13 +413,17 @@ ORDER BY channel, product_rank;
 
 **Query Results**
 
-  Sales Channel      Transactions         Revenue   Revenue Contribution
-  --------------- --------------- --------------- ----------------------
-  Offline           To be updated   To be updated          To be updated
-  GoFood            To be updated   To be updated          To be updated
-  ShopeeFood        To be updated   To be updated          To be updated
-
-For popular products, present the product ranking for each channel.
+| Sales Channel | Product Name | Quantity Sold | Product Rank |
+|:---|:---|---:|---:|
+| GoFood | Kopi Susu Mojang | 90 | 1 |
+| GoFood | Kopi Susu Narika | 88 | 2 |
+| GoFood | Kopi Susu Ragnala | 83 | 3 |
+| Offline | Kopi Susu Narika | 179 | 1 |
+| Offline | Kopi Susu Aksara | 175 | 2 |
+| Offline | Kopi Susu Mojang | 164 | 3 |
+| ShopeeFood | Kopi Susu Aksara | 57 | 1 |
+| ShopeeFood | Kopi Susu Ragnala | 56 | 2 |
+| ShopeeFood | Kopi Susu Jajaka | 51 | 3 |.
 
 **Key Insights**
 
