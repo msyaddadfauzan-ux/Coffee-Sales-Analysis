@@ -29,7 +29,7 @@ The analysis uses three datasets:
 ## 3. Business Questions & SQL Analysis
 
 <details>
-<summary><strong> ### 3.1 Overall Sales Performance </strong></summary>
+<summary><strong>3.1 Overall Sales Performance</strong></summary>
 
 **Business Objective**
 
@@ -83,7 +83,8 @@ SELECT
 
 </details>
 
-### 3.2 Monthly Sales Trend & Growth Analysis
+<details>
+<summary><strong>3.2 Monthly Sales Trend & Growth Analysis</strong></summary>
 
 **Business Objective**
 
@@ -143,6 +144,8 @@ ORDER BY monthly_sales.month;
 - Largest Monthly Decline: June recorded the steepest revenue decline at 27.35% compared to May.
 - Average Order Value: Monthly average order value remained relatively stable, ranging from Rp37,884.60 to Rp41,776.00, despite fluctuations in total revenue.
 - November Recovery: Revenue increased by 18.19% in November compared to October, reaching Rp5,225,000.
+
+</details>
 
 ### 3.3 Product Performance Analysis
 
