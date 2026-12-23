@@ -18,27 +18,11 @@ business evaluation and decision-making.
 
 The analysis uses three datasets:
 
-  ------------------------------------------------------------------------
-  Dataset               Description                                Records
-  --------------------- --------------------- ----------------------------
-  `orders`              Transaction-level                            1,365
-                        data, including order 
-                        date, time, sales     
-                        channel, payment      
-                        method, and total     
-                        amount.               
-
-  `order_details`       Transaction details                          2,368
-                        containing purchased  
-                        products, quantities, 
-                        unit prices, and      
-                        subtotals.            
-
-  `master_menu`         Product reference                               23
-                        data containing menu  
-                        names, categories,    
-                        and default prices.   
-  ------------------------------------------------------------------------
+| Dataset | Description | records |
+|---|---|---:|
+| [orders(clean)](./data/cleaning/orders%28clean%29.csv) | Transaction-level data, including order date, time, sales, channel, payment method, and total_amount | 1,365 |
+| [order_details(clean)](./data/cleaning/order_details%28clean%29.csv) | Transaction details contaiining  purchased products, quantities, unit prices, and subtotals. | 2,368 |
+| [master_menu(clean)](./data/cleaning/master_menu%28clean%29.csv) | Product references data containing menu names, categories, and default prices | 23 menu items |
 
 **Analysis Period:** January 1 -- November 30, 2026
 
