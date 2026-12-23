@@ -28,7 +28,8 @@ The analysis uses three datasets:
 
 ## 3. Business Questions & SQL Analysis
 
-### 3.1 Overall Sales Performance
+<details>
+<summary><strong> ### 3.1 Overall Sales Performance </strong></summary>
 
 **Business Objective**
 
@@ -79,6 +80,8 @@ SELECT
 - Sales Volume: A total of 2,706 items were sold throughout the analysis period.
 - Transaction Value Range: Transaction values ranged from Rp10,000 to Rp140,000, indicating differences in customer spending.
 - Purchasing Behavior: Customers purchased an average of 1.98 items per transaction, suggesting that the typical transaction involved approximately two items.
+
+</details>
 
 ### 3.2 Monthly Sales Trend & Growth Analysis
 
