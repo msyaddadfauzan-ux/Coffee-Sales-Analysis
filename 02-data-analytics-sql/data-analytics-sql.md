@@ -147,7 +147,8 @@ ORDER BY monthly_sales.month;
 
 </details>
 
-### 3.3 Product Performance Analysis
+<details>
+<summary><strong>.3 Product Performance Analysis</summary></strong>
 
 **Business Objective**
 
@@ -210,7 +211,10 @@ ORDER BY product_revenue DESC;
 - **Revenue Concentration:** The top five products accounted for 61.10% of total revenue, indicating that a substantial portion of sales came from a relatively small group of products.
 - **Lowest Sales Volume:** V60 recorded the lowest sales quantity with 14 items sold, generating 266,000 in revenue.
 
-### 3.4 Category Performance Analysis
+</details>
+
+<details>
+<summary><strong>3.4 Category Performance Analysis</summary></strong>
 
 **Business Objective**
 
@@ -256,7 +260,10 @@ GROUP BY mm.category;
 - **Manual Brew has the lowest sales volume and revenue**, with 31 items sold and Rp606,000 in revenue.
 - **Signature Coffee also records the highest average revenue per item**, at Rp25,303.3, while Espresso Based has the lowest average at Rp16,777.8.
 
-### 3.5 Sales Time Analysis
+</details>
+
+<details></details>
+<summary><strong>3.5 Sales Time Analysis</summary></strong>
 
 **Business Objective**
 
@@ -343,7 +350,10 @@ Eight transactions have missing `order_time` values. These records are
 excluded from hourly analysis but remain available for analyses that do
 not require transaction time.
 
-### 3.6 Sales Channel Performance
+</details>
+
+<details>
+<summary><strong>3.6 Sales Channel Performance</summary></strong>
 
 **Business Objective**
 
@@ -420,6 +430,8 @@ ORDER BY channel, product_rank;
 To be completed based on the query results, focusing on channel
 performance, revenue contribution, and differences in popular products
 across channels.
+
+</details>
 
 ### 3.7 Payment Method Analysis
 
