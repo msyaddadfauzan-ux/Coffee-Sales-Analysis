@@ -18,7 +18,7 @@ business evaluation and decision-making.
 
 The analysis uses three datasets:
 
-| Dataset | Description | records |
+| Dataset | Description | Records |
 |---|---|---:|
 | [orders(clean)](./data/cleaning/orders%28clean%29.csv) | Transaction-level data, including order date, time, sales, channel, payment method, and total_amount | 1,365 |
 | [order_details(clean)](./data/cleaning/order_details%28clean%29.csv) | Transaction details contaiining  purchased products, quantities, unit prices, and subtotals. | 2,368 |
@@ -617,14 +617,19 @@ frequency, or customer lifetime value (CLV).
 
 ## 4. Overall Conclusion
 
-Summarize the overall business performance based on findings from all
-eight analytical areas.
+The analysis of Rumwala Coffee's sales performance from January to November 2026 reveals several important patterns in revenue generation, product performance, customer purchasing behavior, and sales channel contribution.
 
-The conclusion should connect revenue performance, monthly trends,
-product and category contributions, transaction timing, sales channels,
-payment methods, and purchasing behavior.
+1. **Sales Performance:** Rumwala Coffee generated total revenue of Rp55,056,000 from 1,365 transactions, selling 2,706 items. The average order value reached Rp40,334.10, with an average of 1.98 items per transaction. Monthly revenue fluctuated throughout the observation period, indicating that sales performance was not consistently growing.
 
-*To be completed after all query results have been reviewed.*
+2. **Product and Category Performance:** Signature Coffee is the primary revenue driver, contributing 71.5% of total revenue. Kopi Susu Ragnala generated the highest individual product revenue, while Kopi Susu Narika recorded the highest sales volume. This indicates that the Signature Coffee category plays a central role in the business's overall performance.
+
+3. **Sales Channel Performance:** Offline transactions contribute the largest share of revenue at 56.0%, followed by GoFood at 27.1% and ShopeeFood at 16.8%. Although offline remains the dominant channel, online platforms collectively account for approximately 43.9% of revenue, demonstrating their importance to the business.
+
+4. **Customer Purchasing Behavior:** Multi-item transactions account for 59.56% of all transactions, compared to 40.44% for single-item purchases. Customers purchase an average of 1.66 distinct products per transaction. Frequently purchased combinations are also dominated by Signature Coffee products, indicating opportunities to encourage additional purchases through product recommendations and cross-selling.
+
+5. **Sales Time Patterns:** Sales activity is concentrated in the afternoon and evening, particularly between 18:00 and 21:00, which contributes 45.0% of hourly revenue. Sunday records the highest transaction volume and revenue among the days of the week, suggesting stronger customer activity during weekends.
+
+Overall, Rumwala Coffee's business performance is strongly supported by its Signature Coffee category, particularly its milk coffee products, while offline transactions remain the largest source of revenue. The analysis also highlights opportunities to improve sales through online channels, product cross-selling, and better alignment of operational resources with peak sales periods.
 
 ## 5. Key Insights
 
@@ -639,16 +644,54 @@ Highlight the 3--5 most significant findings from the entire analysis.
 
 ## 6. Business Recommendations
 
-Translate the analytical findings into actionable recommendations.
+Based on the analysis findings, the following recommendations are proposed to improve sales performance, strengthen product positioning, and optimize business operations.
 
-  Key Finding     Business Recommendation
-  --------------- -------------------------
-  To be updated   To be updated
-  To be updated   To be updated
-  To be updated   To be updated
+### 1. Strengthen Signature Coffee as the Core Product Category
 
-Recommendations should be directly supported by the analysis results and
-relevant to Rumwala Coffee's operational and commercial decisions.
+Signature Coffee contributes 71.5% of total revenue, making it the primary driver of business performance.
+
+**Recommendations:**
+- Maintain consistent product quality and availability across all Signature Coffee variants.
+- Prioritize inventory planning for high-performing products such as Kopi Susu Ragnala, Narika, and Aksara.
+- Use the most popular Signature Coffee products as the main focus of promotional campaigns.
+
+### 2. Develop Cross-Selling Strategies
+
+Multi-item transactions account for 59.56% of total transactions, while the average product variety is 1.66 products per transaction.
+
+**Recommendations:**
+- Introduce product recommendations during ordering to encourage customers to add complementary items.
+- Use frequently purchased combinations, such as Kopi Susu Arja and Kopi Susu Narika, as references for promotional offers.
+- Encourage customers who purchase a single item to explore other menu options through targeted recommendations.
+
+### 3. Optimize Online Sales Channels
+
+Online channels collectively contribute approximately 43.9% of total revenue, indicating their significant role alongside offline sales.
+
+**Recommendations:**
+- Maintain product availability and service quality across GoFood and ShopeeFood.
+- Evaluate promotional activities on each platform based on transaction volume and revenue contribution.
+- Prioritize high-performing products within each platform's promotional listings, based on channel-specific sales performance.
+
+### 4. Align Operational Resources with Peak Sales Periods
+
+Sales activity is concentrated between 18:00 and 21:00, while Sunday records the highest transaction volume and revenue.
+
+**Recommendations:**
+- Ensure sufficient staffing, ingredients, and packaging supplies during peak evening hours.
+- Prepare inventory and operational resources ahead of Sundays to accommodate higher customer demand.
+- Review operational capacity during lower-activity periods to improve resource allocation.
+
+### 5. Improve Sales Monitoring and Performance Evaluation
+
+Monthly revenue fluctuates throughout the observation period, indicating the importance of continuous performance monitoring.
+
+**Recommendations:**
+- Monitor monthly revenue, transaction volume, and Average Order Value (AOV) to identify changes in business performance.
+- Evaluate promotional campaigns by comparing sales performance before and after implementation.
+- Track product and sales channel performance regularly to support inventory planning and business decisions.
+
+Overall, these recommendations aim to strengthen Rumwala Coffee's existing revenue drivers while identifying opportunities to increase transaction value, improve channel performance, and optimize daily operations.
 
 ## 7. Limitations & Considerations
 
@@ -665,9 +708,7 @@ relevant to Rumwala Coffee's operational and commercial decisions.
 
 ## 8. Tools & Technologies
 
--   **PostgreSQL:** Database querying and analysis.
--   **SQL:** Data aggregation, transformation, and analytical
-    calculations.
+-   **PostgreSQL:** Database querying, data aggregations, transformation and analysis.
 -   **GitHub:** Project documentation and version control.
 
 ## 9. Project Files
