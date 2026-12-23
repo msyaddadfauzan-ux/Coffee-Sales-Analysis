@@ -33,24 +33,11 @@ The analysis uses three datasets:
 
 **Business Objective**
 
-Evaluate the overall sales performance of Rumwala Coffee to understand
-its revenue generation, transaction volume, and purchasing activity.
-
-**Business Questions**
-
-1.  How much total revenue was generated during the analysis period?
-2.  How many transactions were recorded?
-3.  How many products were sold?
-4.  What was the average order value (AOV)?
-5.  What were the highest and lowest transaction values?
-6.  How many items were purchased on average per transaction?
+Evaluate total revenue, transaction volume, sales quantity, and average transaction value during the observation period.
 
 **SQL Query**
 
-Transaction-level metrics are aggregated directly from `orders`, while
-product quantities and average items per order are calculated separately
-from `order_details` to prevent duplication caused by one-to-many
-relationships.
+Transaction-level metrics are aggregated directly from orders, while product quantities and average items per order are calculated separately from order_details to prevent duplication caused by one-to-many relationships.
 
 ``` sql
 SELECT
@@ -73,13 +60,8 @@ SELECT
 |---:|---:|---:|---:|---:|---:|---:|
 | Rp55,056,000 | 1,365 | 2,706 | Rp40,334.10 | Rp140,000 | Rp10,000 | 1.98 |
 
-**Key Insights**
-
-- Revenue Generation: Rumwala Coffee generated Rp55,056,000 in total revenue from 1,365 transactions during the analysis period.
-- Average Transaction Value: The average order value reached Rp40,334.10 per transaction.
-- Sales Volume: A total of 2,706 items were sold throughout the analysis period.
-- Transaction Value Range: Transaction values ranged from Rp10,000 to Rp140,000, indicating differences in customer spending.
-- Purchasing Behavior: Customers purchased an average of 1.98 items per transaction, suggesting that the typical transaction involved approximately two items.
+**Analysis**
+Rumwala Coffee generated Rp55,056,000 from 1,365 transactions, with 2,706 items sold and an average order value of Rp40,334.10. The average basket contained 1.98 items, while transaction values ranged from Rp10,000 to Rp140,000.
 
 </details>
 
@@ -87,7 +69,6 @@ SELECT
 <summary><strong>3.2 Monthly Sales Trend & Growth Analysis</strong></summary>
 
 **Business Objective**
-
 Analyze monthly sales performance to identify revenue trends, evaluate changes in average transaction value, and measure month-over-month revenue growth.
 
 **Business Questions**
