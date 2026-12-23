@@ -148,7 +148,7 @@ ORDER BY monthly_sales.month;
 </details>
 
 <details>
-<summary><strong>.3 Product Performance Analysis</summary></strong>
+<summary><strong>3.3 Product Performance Analysis</summary></strong>
 
 **Business Objective**
 
@@ -262,7 +262,7 @@ GROUP BY mm.category;
 
 </details>
 
-<details></details>
+<details>
 <summary><strong>3.5 Sales Time Analysis</summary></strong>
 
 **Business Objective**
@@ -433,7 +433,8 @@ across channels.
 
 </details>
 
-### 3.7 Payment Method Analysis
+<details>
+<summary><strong>3.7 Payment Method Analysis</summary></strong>
 
 **Business Objective**
 
@@ -492,7 +493,10 @@ classification should be interpreted carefully because they may
 represent platform-based payment classifications rather than
 conventional payment instruments.
 
-### 3.8 Customer Purchasing Behavior
+</details>
+
+<details>
+<summary><strong>3.8 Customer Purchasing Behavior</summary></strong>
 
 **Business Objective**
 
@@ -632,6 +636,8 @@ The dataset does not contain a customer identifier (`customer_id`).
 Therefore, this analysis focuses on transaction-level purchasing
 behavior and cannot measure customer retention, repeat purchase
 frequency, or customer lifetime value (CLV).
+
+</details>
 
 ## 4. Overall Conclusion
 
