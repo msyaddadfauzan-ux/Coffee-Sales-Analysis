@@ -520,6 +520,16 @@ FROM (
 GROUP BY basket_size
 ORDER BY basket_size;
 ```
+**Query Result**
+| Basket Size (Items) | Transaction Share (%) | Average Basket Size |
+|---:|---:|---:|
+| 1 | 40.44 | 1.00 |
+| 2 | 33.41 | 2.00 |
+| 3 | 16.70 | 3.00 |
+| 4 | 6.81 | 4.00 |
+| 5 | 2.27 | 5.00 |
+| 6 | 0.29 | 6.00 |
+| 7 | 0.07 | 7.00 |
 
 **SQL Query --- Single-Item vs Multi-Item Transactions**
 
@@ -542,6 +552,11 @@ FROM (
 GROUP BY basket_category
 ORDER BY total_transaction DESC;
 ```
+**Query Result**
+| Basket Category | Total Transactions | Transaction Share (%) |
+|:---|---:|---:|
+| Multi-Item | 813 | 59.56 |
+| Single-Item | 552 | 40.44 |
 
 **SQL Query --- Average Product Variety per Transaction**
 
@@ -557,6 +572,12 @@ FROM (
     GROUP BY o.order_id
 ) AS basket;
 ```
+
+**Query Result**
+| Average Product Variety |
+|---:|
+| 1.66 |
+
 
 **SQL Query --- Product Combination Analysis**
 
@@ -583,14 +604,21 @@ ORDER BY total_transaction DESC;
 
 **Query Results**
 
-Present basket size distribution, single-item versus multi-item
-transaction share, average product variety, and most frequent product
-combinations.
+| Product 1 | Product 2 | Total Transactions |
+|:---|:---|---:|
+| Kopi Susu Arja | Kopi Susu Narika | 44 |
+| Kopi Susu Narika | Kopi Susu Jajaka | 39 |
+| Kopi Susu Aksara | Kopi Susu Ragnala | 35 |
+| Kopi Susu Jajaka | Kopi Susu Ragnala | 35 |
+| Kopi Susu Jajaka | Kopi Susu Mojang | 34 |
 
 **Key Insights**
 
-To be completed based on the query results, focusing on common basket
-sizes, product variety, and frequently purchased product combinations.
+- **Single-item purchases represent the largest individual basket size**, accounting for 40.44% of transactions. However, multi-item transactions collectively dominate, representing 59.56% of all transactions.
+- **Most transactions contain one or two items**, accounting for 73.85% of total transactions.
+- **Average product variety is 1.66 products per transaction**, indicating that customers purchase relatively few distinct products in each order.
+- **Kopi Susu Arja and Kopi Susu Narika are the most frequently purchased combination**, appearing together in 44 transactions.
+- **Signature Coffee products dominate the most frequent product combinations**, suggesting potential opportunities for cross-selling between these menu items.
 
 **Data Limitation**
 
