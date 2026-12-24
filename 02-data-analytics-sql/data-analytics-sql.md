@@ -28,6 +28,8 @@ The analysis uses three datasets:
 
 ## 3. Business Questions & SQL Analysis
 
+Each section below presents the business objective, the SQL query used, its result, and a concise interpretation.
+
 <details>
 <summary><strong>3.1 Overall Sales Performance</strong></summary>
 
@@ -61,6 +63,7 @@ SELECT
 | Rp55,056,000 | 1,365 | 2,706 | Rp40,334.10 | Rp140,000 | Rp10,000 | 1.98 |
 
 **Analysis**
+
 Rumwala Coffee generated Rp55,056,000 from 1,365 transactions, with 2,706 items sold and an average order value of Rp40,334.10. The average basket contained 1.98 items, while transaction values ranged from Rp10,000 to Rp140,000.
 
 </details>
@@ -69,13 +72,8 @@ Rumwala Coffee generated Rp55,056,000 from 1,365 transactions, with 2,706 items 
 <summary><strong>3.2 Monthly Sales Trend & Growth Analysis</strong></summary>
 
 **Business Objective**
-Analyze monthly sales performance to identify revenue trends, evaluate changes in average transaction value, and measure month-over-month revenue growth.
 
-**Business Questions**
-
-1.  How did monthly revenue change throughout the analysis period?
-2.  How did monthly average order value change over time?
-3.  How much did revenue grow or decline compared to the previous month?
+Examine monthly revenue and average order value, including month-over-month changes.
 
 **SQL Query**
 
@@ -117,30 +115,17 @@ ORDER BY monthly_sales.month;
 | October 2026 | 4,421,000 | 40,559.6 | 5,259,000 | -15.93% |
 | November 2026 | 5,225,000 | 40,192.3 | 4,421,000 | 18.19% |.
 
-**Key Insights**
-- Revenue Fluctuation: Monthly revenue fluctuated throughout the analysis period, with no consistent upward or downward trend.
-- Highest Revenue: January recorded the highest monthly revenue at Rp6,343,000.
-- Lowest Revenue: March recorded the lowest monthly revenue at Rp3,940,000.
-- Strongest Monthly Growth: April experienced the highest month-over-month revenue growth at 36.68%, following the decline in March.
-- Largest Monthly Decline: June recorded the steepest revenue decline at 27.35% compared to May.
-- Average Order Value: Monthly average order value remained relatively stable, ranging from Rp37,884.60 to Rp41,776.00, despite fluctuations in total revenue.
-- November Recovery: Revenue increased by 18.19% in November compared to October, reaching Rp5,225,000.
+**Analysis**
 
-</details>
+Monthly revenue fluctuated during the observation period, reaching its highest point in January (Rp6,343,000) and its lowest in March (Rp3,940,000). April recorded the strongest month-over-month growth (36.68%), while June had the steepest decline (-27.35%). AOV remained comparatively stable, and revenue recovered by 18.19% in November.
 
-<details>
+</details> 
+<details> 
 <summary><strong>3.3 Product Performance Analysis</summary></strong>
 
 **Business Objective**
 
-Evaluate individual product performance to identify products that
-contribute most significantly to sales volume and revenue.
-
-**Business Questions**
-
-1.  Which products have the highest sales quantity?
-2.  Which products generate the highest revenue?
-3.  What percentage of total revenue is contributed by each product?
+Identify the products generating the highest sales volume and revenue, and measure each product's contribution to total revenue.
 
 **SQL Query**
 
@@ -184,13 +169,9 @@ ORDER BY product_revenue DESC;
 | Japanese | 17 | 340,000 | 0.62 |
 | V60 | 14 | 266,000 | 0.48 |
 
-**Key Insights**
+**Analysis**
 
-- **Top Revenue Contributor:** Kopi Susu Ragnala generated the highest product revenue at 7,056,000, contributing 12.82% of total revenue.
-- **Best-Selling Product by Quantity:** Kopi Susu Narika recorded the highest sales volume with 317 items sold.
-- **Signature Coffee Dominance:** The six leading products were all signature coffee variants, collectively contributing 71.53% of total revenue.
-- **Revenue Concentration:** The top five products accounted for 61.10% of total revenue, indicating that a substantial portion of sales came from a relatively small group of products.
-- **Lowest Sales Volume:** V60 recorded the lowest sales quantity with 14 items sold, generating 266,000 in revenue.
+Kopi Susu Ragnala generated the highest product revenue (Rp7,056,000; 12.82%), while Kopi Susu Narika recorded the highest quantity sold (317 items). The six leading Signature Coffee variants contributed 71.53% of total revenue, and the top five products accounted for 61.10%. V60 had the lowest sales quantity, at 14 items.
 
 </details>
 
@@ -199,15 +180,7 @@ ORDER BY product_revenue DESC;
 
 **Business Objective**
 
-Understand sales performance across product categories to identify the
-categories that contribute most significantly to business revenue.
-
-**Business Questions**
-
-1.  Which product categories generate the highest sales quantity?
-2.  Which categories contribute the most revenue?
-3.  What percentage of total revenue comes from each category?
-4.  What is the average transaction-detail subtotal for each category?
+Compare sales volume, revenue contribution, and average order-detail subtotal across product categories.
 
 **SQL Query**
 
@@ -236,10 +209,7 @@ GROUP BY mm.category;
 
 **Key Insights**
 
-- **Signature Coffee dominates category performance**, generating Rp39,372,000 or 71.5% of total revenue, with 1,789 items sold.
-- **Non Coffee Based ranks second**, contributing Rp10,456,000 (19.0%) of total revenue and recording 598 items sold.
-- **Manual Brew has the lowest sales volume and revenue**, with 31 items sold and Rp606,000 in revenue.
-- **Signature Coffee also records the highest average revenue per item**, at Rp25,303.3, while Espresso Based has the lowest average at Rp16,777.8.
+Signature Coffee dominated category performance, generating Rp39,372,000 (71.5% of revenue) from 1,789 items. Non Coffee Based ranked second with 19.0% of revenue, while Manual Brew recorded the lowest sales volume and revenue. Average detail subtotal is the average subtotal per order-detail record, not the average unit price.
 
 </details>
 
@@ -248,16 +218,7 @@ GROUP BY mm.category;
 
 **Business Objective**
 
-Explore transaction patterns across different time periods to understand
-when customers are most active and when the business generates the
-highest revenue.
-
-**Business Questions**
-
-1.  At what hour is the highest revenue generated?
-2.  How does average order value differ by hour?
-3.  What is the revenue contribution of each operating hour?
-4.  Which day of the week records the highest transaction volume?
+Understand how revenue and transaction activity vary by hour and day of the week.
 
 **SQL Query --- Sales Performance by Hour**
 
@@ -316,20 +277,13 @@ order by extract(dow from order_date) asc;
 | Friday | 165 | 6,869,000 |
 | Saturday | 195 | 7,767,000 |
 
-**Key Insights**
-
-- **Evening hours drive the highest revenue:** 19:00 records the highest hourly revenue at Rp6,839,000 (12.5%). Overall, the 18:00–21:00 period contributes 45.0% of hourly revenue.
-- **Sales activity increases in the afternoon:** Revenue generally rises from 15:00 onward, indicating stronger customer activity toward the evening.
-- **Sunday is the strongest sales day:** It records 278 transactions and Rp11,358,000 in revenue, the highest among all days.
-- **Weekday sales are relatively lower:** Wednesday generates the lowest daily revenue at Rp6,647,000, while Friday records the fewest transactions at 165.
-- **Highest AOV does not coincide with peak revenue:** 13:00 records the highest AOV at Rp43,622, suggesting that transaction value and total revenue peak at different times.
-- **Morning hours show the lowest sales activity:** 08:00 generates the lowest hourly revenue at Rp1,545,000, contributing 2.8% of hourly revenue.
-
 **Data Consideration**
 
-Eight transactions have missing `order_time` values. These records are
-excluded from hourly analysis but remain available for analyses that do
-not require transaction time.
+Eight transactions have missing `order_time` values. These records are excluded from hourly analysis but remain available for analyses that do not require transaction time.
+
+**Analysis**
+
+The 18:00–21:00 period contributed 45.0% of hourly revenue, with 19:00 recording the highest revenue (Rp6,839,000). The highest AOV occurred at 13:00 (Rp43,622). Sunday had the highest transaction count and revenue, while 08:00 had the lowest hourly revenue.
 
 </details>
 
@@ -338,16 +292,7 @@ not require transaction time.
 
 **Business Objective**
 
-Compare sales performance across different channels to understand their
-contribution to overall revenue and transaction volume.
-
-**Business Questions**
-
-1.  Which sales channel records the highest number of transactions?
-2.  Which channel generates the highest revenue?
-3.  What percentage of total revenue comes from each channel?
-4.  Which products are most frequently purchased through each sales
-    channel?
+Compare transaction volume and revenue across sales channels, and identify each channel's leading products.
 
 **SQL Query --- Sales Performance by Channel**
 
@@ -406,11 +351,9 @@ ORDER BY channel, product_rank;
 | ShopeeFood | Kopi Susu Ragnala | 56 | 2 |
 | ShopeeFood | Kopi Susu Jajaka | 51 | 3 |.
 
-**Key Insights**
+**Analysis**
 
-To be completed based on the query results, focusing on channel
-performance, revenue contribution, and differences in popular products
-across channels.
+Offline was the largest channel, contributing Rp30,839,000 (56.0%) from 778 transactions. GoFood and ShopeeFood together contributed approximately 43.9% of revenue. The leading products differed slightly by channel: Mojang on GoFood, Narika offline, and Aksara on ShopeeFood.
 
 </details>
 
@@ -419,17 +362,7 @@ across channels.
 
 **Business Objective**
 
-Understand payment preferences and evaluate how different payment
-methods contribute to transaction activity and revenue across sales
-channels.
-
-**Business Questions**
-
-1.  How many transactions are recorded for each payment method within
-    each sales channel?
-2.  How much revenue is generated by each payment method?
-3.  What is the average order value for each payment method?
-4.  How are payment methods distributed within each sales channel?
+Evaluate transaction volume, revenue, average order value, and payment distribution within each sales channel.
 
 **SQL Query**
 
@@ -460,19 +393,13 @@ ORDER BY order_type, total DESC;
 | Offline | QRIS | 383 | 14,854,000 | 38,783.3 | 49.42 |
 | ShopeeFood | ShopeeFood | 218 | 9,271,000 | 42,527.5 | 100.00 |
 
-**Key Insights**
+**Analysis**
 
-- **Cash is the most frequently used offline payment method**, accounting for 392 transactions (50.58%), slightly higher than QRIS with 383 transactions (49.42%).
-- **Offline payment preferences are nearly evenly distributed** between Cash and QRIS, indicating that both payment methods play an important role in in-store transactions.
-- **ShopeeFood records the highest AOV**, at Rp42,527.5, followed by GoFood at Rp40,504.1 and Offline Cash at Rp40,400.5.
-- **GoFood and ShopeeFood transactions are recorded under their respective platform names**, each representing 100% of transactions within their sales channel.
+Offline payments were almost evenly split between Cash (50.58%) and QRIS (49.42%). ShopeeFood recorded the highest AOV (Rp42,527.5), followed by GoFood (Rp40,504.1).
 
 **Data Consideration**
 
-GoFood and ShopeeFood also appear in the `payment_method` field. Their
-classification should be interpreted carefully because they may
-represent platform-based payment classifications rather than
-conventional payment instruments.
+GoFood and ShopeeFood also appear in the `payment_method` field. Their classification should be interpreted carefully because they may represent platform-based payment classifications rather than conventional payment instruments.
 
 </details>
 
@@ -481,25 +408,14 @@ conventional payment instruments.
 
 **Business Objective**
 
-Explore transaction-level purchasing patterns to understand basket size,
-product variety, and combinations of products purchased together.
-
-**Business Questions**
-
-1.  How are transactions distributed by basket size?
-2.  What proportion of transactions contain a single item versus
-    multiple items?
-3.  How many different products are purchased on average in one
-    transaction?
-4.  Which product combinations occur most frequently?
+Explore transaction basket sizes, product variety, and frequently purchased product combinations.
 
 **SQL Query --- Basket Size Distribution**
 
 ``` sql
 SELECT
     basket_size,
-    ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER(), 2) AS transaction_share,
-    ROUND(AVG(basket_size), 2) AS avg_basket_size
+    ROUND(COUNT(*) * 100.0 / SUM(COUNT(*)) OVER(), 2) AS transaction_share
 FROM (
     SELECT
         o.order_id,
@@ -512,15 +428,15 @@ GROUP BY basket_size
 ORDER BY basket_size;
 ```
 **Query Result**
-| Basket Size (Items) | Transaction Share (%) | Average Basket Size |
-|---:|---:|---:|
-| 1 | 40.44 | 1.00 |
-| 2 | 33.41 | 2.00 |
-| 3 | 16.70 | 3.00 |
-| 4 | 6.81 | 4.00 |
-| 5 | 2.27 | 5.00 |
-| 6 | 0.29 | 6.00 |
-| 7 | 0.07 | 7.00 |
+| Basket Size (Items) | Transaction Share (%) |
+|---:|---:|
+| 1 | 40.44 |
+| 2 | 33.41 |
+| 3 | 16.70 |
+| 4 | 6.81 |
+| 5 | 2.27 |
+| 6 | 0.29 |
+| 7 | 0.07 |
 
 **SQL Query --- Single-Item vs Multi-Item Transactions**
 
@@ -603,49 +519,60 @@ ORDER BY total_transaction DESC;
 | Kopi Susu Jajaka | Kopi Susu Ragnala | 35 |
 | Kopi Susu Jajaka | Kopi Susu Mojang | 34 |
 
-**Key Insights**
+The table shows the five most frequent combinations from the query output. The SQL query itself does not limit the result to five rows.
 
-- **Single-item purchases represent the largest individual basket size**, accounting for 40.44% of transactions. However, multi-item transactions collectively dominate, representing 59.56% of all transactions.
-- **Most transactions contain one or two items**, accounting for 73.85% of total transactions.
-- **Average product variety is 1.66 products per transaction**, indicating that customers purchase relatively few distinct products in each order.
-- **Kopi Susu Arja and Kopi Susu Narika are the most frequently purchased combination**, appearing together in 44 transactions.
-- **Signature Coffee products dominate the most frequent product combinations**, suggesting potential opportunities for cross-selling between these menu items.
+**Analysis**
+
+Multi-item transactions represented 59.56% of orders, while single-item transactions accounted for 40.44%. The average transaction contained 1.66 distinct products. Arja and Narika were the most frequent product combination (44 transactions). Because the dataset has no customer identifier, the analysis cannot measure retention, repeat-purchase frequency, or customer lifetime value.
 
 **Data Limitation**
 
-The dataset does not contain a customer identifier (`customer_id`).
-Therefore, this analysis focuses on transaction-level purchasing
-behavior and cannot measure customer retention, repeat purchase
-frequency, or customer lifetime value (CLV).
+The dataset does not contain a customer identifier (`customer_id`). Therefore, this analysis focuses on transaction-level purchasing behavior and cannot measure customer retention, repeat purchase frequency, or customer lifetime value (CLV).
 
 </details>
 
-## 4. Overall Conclusion
+## 4. Key Findings
 
-The analysis of Rumwala Coffee's sales performance from January to November 2026 reveals several important patterns in revenue generation, product performance, customer purchasing behavior, and sales channel contribution.
+<details><summary><Strong>1.Revenue Performance Is More Volatile Than Average Transaction Value</summary></strong>
 
-1. **Sales Performance:** Rumwala Coffee generated total revenue of Rp55,056,000 from 1,365 transactions, selling 2,706 items. The average order value reached Rp40,334.10, with an average of 1.98 items per transaction. Monthly revenue fluctuated throughout the observation period, indicating that sales performance was not consistently growing.
+Monthly revenue fluctuated considerably throughout the observation period, ranging from Rp3.94 million in March to Rp6.34 million in January. In contrast, monthly Average Order Value (AOV) remained within a relatively narrower range of approximately Rp37,884 to Rp41,776.
 
-2. **Product and Category Performance:** Signature Coffee is the primary revenue driver, contributing 71.5% of total revenue. Kopi Susu Ragnala generated the highest individual product revenue, while Kopi Susu Narika recorded the highest sales volume. This indicates that the Signature Coffee category plays a central role in the business's overall performance.
+This contrast suggests that changes in monthly revenue may be more closely associated with fluctuations in transaction volume than with substantial changes in customer spending per transaction. However, monthly transaction counts would need to be examined directly to confirm this relationship. The relatively stable AOV also indicates that the average spending per transaction remained broadly consistent despite changes in monthly revenue.
 
-3. **Sales Channel Performance:** Offline transactions contribute the largest share of revenue at 56.0%, followed by GoFood at 27.1% and ShopeeFood at 16.8%. Although offline remains the dominant channel, online platforms collectively account for approximately 43.9% of revenue, demonstrating their importance to the business.
+</details>
 
-4. **Customer Purchasing Behavior:** Multi-item transactions account for 59.56% of all transactions, compared to 40.44% for single-item purchases. Customers purchase an average of 1.66 distinct products per transaction. Frequently purchased combinations are also dominated by Signature Coffee products, indicating opportunities to encourage additional purchases through product recommendations and cross-selling.
+<details><summary><strong>2. Revenue Depends Heavily on a Cohesive Group of Signature Coffee Products</summary></strong>
 
-5. **Sales Time Patterns:** Sales activity is concentrated in the afternoon and evening, particularly between 18:00 and 21:00, which contributes 45.0% of hourly revenue. Sunday records the highest transaction volume and revenue among the days of the week, suggesting stronger customer activity during weekends.
+Signature Coffee generated 71.5% of total revenue, demonstrating a strong dependence on this category. More notably, its six variants collectively accounted for 71.53% of revenue, with individual contributions ranging from 10.43% to 12.82%.
+
+Although Kopi Susu Ragnala generated the highest individual product revenue (Rp7.06 million), the difference between the six leading variants was relatively limited. This indicates that revenue concentration is not driven by a single dominant product, but by a group of consistently high-contributing products. Consequently, maintaining the availability and performance of the broader Signature Coffee range is important to sustaining revenue.
+
+</details>
+
+<details><summary><strong>3. Sales Channel Performance</summary></strong>
+
+Offline transactions contributed 56.0% of total revenue, while GoFood and ShopeeFood collectively accounted for approximately 43.9%. This indicates that online platforms already represent a substantial sales channel rather than merely an additional source of transactions.
+
+The leading products also differ across channels: Kopi Susu Mojang ranked first on GoFood, Kopi Susu Narika led offline sales, and Kopi Susu Aksara ranked first on ShopeeFood. These differences suggest that product performance is not entirely uniform across purchasing channels. Channel-specific product preferences can therefore provide a basis for more targeted product placement and promotional evaluation.
+
+</details>
+
+<details><summary></strong>4. Customer Purchasing Behavior</summary></strong>
+    
+The 18:00–21:00 period generated 45.0% of hourly revenue, with 19:00 alone contributing 12.5%. This concentration identifies the evening period as a critical operational window for sales activity.
+
+Sunday recorded the highest total revenue and transaction count among the days of the week. However, when revenue is divided by transaction count, Friday generated a higher average revenue per transaction than Sunday. This distinction shows that high aggregate revenue can result from transaction volume rather than higher spending per transaction. Operational planning should therefore consider both demand volume and transaction value, rather than relying on total revenue alone.
+
+</details>
+
+<details><summary><strong>5. Sales Time Patterns Sales</summary></strong>
+Multi-item transactions represented 59.56% of all orders, compared with 40.44% for single-item transactions. Nevertheless, approximately 90.55% of transactions contained between one and three items. The average basket contained 1.98 items, while the average number of distinct products per transaction was lower at 1.66.
+
+The difference between these two measures indicates that transactions can contain multiple units without necessarily involving an equally large variety of products. Furthermore, the most frequent product combination, Kopi Susu Arja and Kopi Susu Narika, appeared in only 44 transactions. This suggests that although multi-item purchasing is common, no single product combination dominates customer baskets. There may therefore be opportunities to encourage broader product combinations through cross-selling, although the available data does not establish why customers choose particular combinations.
+
+</details>
 
 Overall, Rumwala Coffee's business performance is strongly supported by its Signature Coffee category, particularly its milk coffee products, while offline transactions remain the largest source of revenue. The analysis also highlights opportunities to improve sales through online channels, product cross-selling, and better alignment of operational resources with peak sales periods.
-
-## 5. Key Insights
-
-Highlight the 3--5 most significant findings from the entire analysis.
-
-1.  **Overall Sales Performance:** To be updated based on the findings.
-2.  **Monthly Sales Trends:** To be updated based on the findings.
-3.  **Product & Category Contribution:** To be updated based on the
-    findings.
-4.  **Sales Channel Performance:** To be updated based on the findings.
-5.  **Purchasing Behavior:** To be updated based on the findings.
 
 ## 6. Business Recommendations
 
