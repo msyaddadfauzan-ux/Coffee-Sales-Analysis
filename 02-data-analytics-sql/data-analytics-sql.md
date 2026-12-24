@@ -1,6 +1,6 @@
-# Coffee Shop Sales & Business Performance Analysis
+# ☕Coffee Shop Sales & Business Performance Analysis
 
-## 1. Project Overview
+## 📒 1. Project Overview
 
 This project analyzes Rumwala Coffee's sales transaction data from
 January to November 2026 using PostgreSQL.
@@ -14,7 +14,7 @@ By translating business questions into SQL queries, this project aims to
 transform transactional data into meaningful insights that can support
 business evaluation and decision-making.
 
-## 2. Dataset Overview
+## 🗄️ 2. Dataset Overview
 
 The analysis uses three datasets:
 
@@ -26,18 +26,18 @@ The analysis uses three datasets:
 
 **Analysis Period:** January 1 -- November 30, 2026
 
-## 3. Business Questions & SQL Analysis
+## 🗂️ 3. Business Questions & SQL Analysis
 
 Each section below presents the business objective, the SQL query used, its result, and a concise interpretation.
 
 <details>
-<summary><strong>3.1 Overall Sales Performance</strong></summary>
+<summary><strong>❓ 3.1 Overall Sales Performance</strong></summary>
 
-**Business Objective**
+**📌 Business Objective**
 
 Evaluate total revenue, transaction volume, sales quantity, and average transaction value during the observation period.
 
-**SQL Query**
+**⛁ SQL Query**
 
 Transaction-level metrics are aggregated directly from orders, while product quantities and average items per order are calculated separately from order_details to prevent duplication caused by one-to-many relationships.
 
@@ -57,25 +57,25 @@ SELECT
      ) AS basket) AS average_items_per_order;
 ```
 
-**Query Results**
+**📋 Query Results**
 | Total Revenue | Total Transactions | Total Items Sold | Average Order Value | Highest Transaction | Lowest Transaction | Average Items per Order |
 |---:|---:|---:|---:|---:|---:|---:|
 | Rp55,056,000 | 1,365 | 2,706 | Rp40,334.10 | Rp140,000 | Rp10,000 | 1.98 |
 
-**Analysis**
+**📈 Analysis**
 
 Rumwala Coffee generated Rp55,056,000 from 1,365 transactions, with 2,706 items sold and an average order value of Rp40,334.10. The average basket contained 1.98 items, while transaction values ranged from Rp10,000 to Rp140,000.
 
 </details>
 
 <details>
-<summary><strong>3.2 Monthly Sales Trend & Growth Analysis</strong></summary>
+<summary><strong>❓ 3.2 Monthly Sales Trend & Growth Analysis</strong></summary>
 
-**Business Objective**
+**📌 Business Objective**
 
 Examine monthly revenue and average order value, including month-over-month changes.
 
-**SQL Query**
+**⛁ SQL Query**
 
 ``` sql
 SELECT
@@ -100,7 +100,7 @@ FROM (
 ORDER BY monthly_sales.month;
 ```
 
-**Query Results**
+**📋 Query Results**
 | Month | Monthly Revenue | Average Order Value | Previous Month Revenue | MoM Growth |
 |:---|---:|---:|---:|---:|
 | January 2026 | 6,343,000 | 40,401.3 | - | - |
@@ -115,19 +115,20 @@ ORDER BY monthly_sales.month;
 | October 2026 | 4,421,000 | 40,559.6 | 5,259,000 | -15.93% |
 | November 2026 | 5,225,000 | 40,192.3 | 4,421,000 | 18.19% |.
 
-**Analysis**
+**📈 Analysis**
 
 Monthly revenue fluctuated during the observation period, reaching its highest point in January (Rp6,343,000) and its lowest in March (Rp3,940,000). April recorded the strongest month-over-month growth (36.68%), while June had the steepest decline (-27.35%). AOV remained comparatively stable, and revenue recovered by 18.19% in November.
 
 </details> 
-<details> 
-<summary><strong>3.3 Product Performance Analysis</summary></strong>
 
-**Business Objective**
+<details> 
+<summary><strong>❓ 3.3 Product Performance Analysis</summary></strong>
+
+**📌 Business Objective**
 
 Identify the products generating the highest sales volume and revenue, and measure each product's contribution to total revenue.
 
-**SQL Query**
+**⛁ SQL Query**
 
 ``` sql
 SELECT
@@ -142,7 +143,7 @@ GROUP BY mm.item_name
 ORDER BY product_revenue DESC;
 ```
 
-**Query Results**
+**📋 Query Results**
 | Product Name | Items Sold | Product Revenue | Revenue Contribution (%) |
 |:---|---:|---:|---:|
 | Kopi Susu Ragnala | 294 | 7,056,000 | 12.82 |
@@ -169,20 +170,20 @@ ORDER BY product_revenue DESC;
 | Japanese | 17 | 340,000 | 0.62 |
 | V60 | 14 | 266,000 | 0.48 |
 
-**Analysis**
+**📈 Analysis**
 
 Kopi Susu Ragnala generated the highest product revenue (Rp7,056,000; 12.82%), while Kopi Susu Narika recorded the highest quantity sold (317 items). The six leading Signature Coffee variants contributed 71.53% of total revenue, and the top five products accounted for 61.10%. V60 had the lowest sales quantity, at 14 items.
 
 </details>
 
 <details>
-<summary><strong>3.4 Category Performance Analysis</summary></strong>
+<summary><strong>❓ 3.4 Category Performance Analysis</summary></strong>
 
-**Business Objective**
+**📌 Business Objective**
 
 Compare sales volume, revenue contribution, and average order-detail subtotal across product categories.
 
-**SQL Query**
+**⛁ SQL Query**
 
 ``` sql
 SELECT
@@ -197,7 +198,7 @@ JOIN order_details od ON mm.item_id = od.item_id
 GROUP BY mm.category;
 ```
 
-**Query Results**
+**📋 Query Results**
 
 | Category | Items Sold | Total Revenue (Rp) | Revenue Contribution (%) | Average Revenue (Rp) |
 |:---|---:|---:|---:|---:|
@@ -207,20 +208,20 @@ GROUP BY mm.category;
 | Non Coffee Based | 598 | 10,456,000 | 19.0 | 19,691.1 |
 | Signature Coffee | 1,789 | 39,372,000 | 71.5 | 25,303.3 |
 
-**Key Insights**
+**📈 Analysis**
 
 Signature Coffee dominated category performance, generating Rp39,372,000 (71.5% of revenue) from 1,789 items. Non Coffee Based ranked second with 19.0% of revenue, while Manual Brew recorded the lowest sales volume and revenue. Average detail subtotal is the average subtotal per order-detail record, not the average unit price.
 
 </details>
 
 <details>
-<summary><strong>3.5 Sales Time Analysis</summary></strong>
+<summary><strong>❓ 3.5 Sales Time Analysis</summary></strong>
 
-**Business Objective**
+**📌 Business Objective**
 
 Understand how revenue and transaction activity vary by hour and day of the week.
 
-**SQL Query --- Sales Performance by Hour**
+**⛁ SQL Query --- Sales Performance by Hour**
 
 ``` sql
 SELECT
@@ -234,7 +235,7 @@ WHERE order_time IS NOT NULL
 GROUP BY order_hour
 ORDER BY order_hour ASC;
 ```
-**Query Results**
+**📋 Query Results**
 | Order Hour | Total Revenue (Rp) | Average Order Value (Rp) | Revenue Contribution (%) |
 |---:|---:|---:|---:|
 | 08:00 | 1,545,000 | 34,333.0 | 2.8 |
@@ -253,7 +254,7 @@ ORDER BY order_hour ASC;
 | 21:00 | 5,594,000 | 42,378.0 | 10.2 |
 | 22:00 | 3,350,000 | 40,853.0 | 6.1 |
 
-**SQL Query --- Transaction Distribution by Day**
+**⛁ SQL Query --- Transaction Distribution by Day**
 
 ``` sql
 select
@@ -265,7 +266,7 @@ group by to_char(order_date, 'FMDay'), extract(dow from order_date)
 order by extract(dow from order_date) asc;
 ```
 
-**Query Results**
+**📋 Query Results**
 
 | Day | Total Transactions | Total Revenue (Rp) |
 |:---|---:|---:|
@@ -277,24 +278,24 @@ order by extract(dow from order_date) asc;
 | Friday | 165 | 6,869,000 |
 | Saturday | 195 | 7,767,000 |
 
-**Data Consideration**
+**ℹ️ Data Consideration**
 
 Eight transactions have missing `order_time` values. These records are excluded from hourly analysis but remain available for analyses that do not require transaction time.
 
-**Analysis**
+**📈 Analysis**
 
 The 18:00–21:00 period contributed 45.0% of hourly revenue, with 19:00 recording the highest revenue (Rp6,839,000). The highest AOV occurred at 13:00 (Rp43,622). Sunday had the highest transaction count and revenue, while 08:00 had the lowest hourly revenue.
 
 </details>
 
 <details>
-<summary><strong>3.6 Sales Channel Performance</summary></strong>
+<summary><strong>❓ 3.6 Sales Channel Performance</summary></strong>
 
-**Business Objective**
+**📌 Business Objective**
 
 Compare transaction volume and revenue across sales channels, and identify each channel's leading products.
 
-**SQL Query --- Sales Performance by Channel**
+**⛁ SQL Query --- Sales Performance by Channel**
 
 ``` sql
 SELECT
@@ -306,14 +307,14 @@ SELECT
 FROM orders
 GROUP BY order_type;
 ```
-**Query Result**
+**📋 Query Result**
 | Sales Channel | Transactions | Total Revenue (Rp) | Revenue Contribution (%) |
 |:---|---:|---:|---:|
 | ShopeeFood | 218 | 9,271,000 | 16.8 |
 | GoFood | 369 | 14,946,000 | 27.1 |
 | Offline | 778 | 30,839,000 | 56.0 |
 
-**SQL Query --- Top 3 Products by Channel**
+**⛁ SQL Query --- Top 3 Products by Channel**
 
 ``` sql
 SELECT
@@ -337,7 +338,7 @@ FROM (
 ORDER BY channel, product_rank;
 ```
 
-**Query Results**
+**📋 Query Results**
 
 | Sales Channel | Product Name | Quantity Sold | Product Rank |
 |:---|:---|---:|---:|
@@ -351,20 +352,20 @@ ORDER BY channel, product_rank;
 | ShopeeFood | Kopi Susu Ragnala | 56 | 2 |
 | ShopeeFood | Kopi Susu Jajaka | 51 | 3 |.
 
-**Analysis**
+**📈 Analysis**
 
 Offline was the largest channel, contributing Rp30,839,000 (56.0%) from 778 transactions. GoFood and ShopeeFood together contributed approximately 43.9% of revenue. The leading products differed slightly by channel: Mojang on GoFood, Narika offline, and Aksara on ShopeeFood.
 
 </details>
 
 <details>
-<summary><strong>3.7 Payment Method Analysis</summary></strong>
+<summary><strong>❓ 3.7 Payment Method Analysis</summary></strong>
 
-**Business Objective**
+**📌 Business Objective**
 
 Evaluate transaction volume, revenue, average order value, and payment distribution within each sales channel.
 
-**SQL Query**
+**⛁ SQL Query**
 
 ``` sql
 SELECT
@@ -384,7 +385,7 @@ GROUP BY order_type, payment_method
 ORDER BY order_type, total DESC;
 ```
 
-**Query Results**
+**📋 Query Results**
 
 | Sales Channel | Payment Method | Transactions | Revenue (Rp) | AOV (Rp) | Payment Distribution (%) |
 |:---|:---|---:|---:|---:|---:|
@@ -393,24 +394,24 @@ ORDER BY order_type, total DESC;
 | Offline | QRIS | 383 | 14,854,000 | 38,783.3 | 49.42 |
 | ShopeeFood | ShopeeFood | 218 | 9,271,000 | 42,527.5 | 100.00 |
 
-**Analysis**
+**📈 Analysis**
 
 Offline payments were almost evenly split between Cash (50.58%) and QRIS (49.42%). ShopeeFood recorded the highest AOV (Rp42,527.5), followed by GoFood (Rp40,504.1).
 
-**Data Consideration**
+**ℹ️ Data Consideration**
 
 GoFood and ShopeeFood also appear in the `payment_method` field. Their classification should be interpreted carefully because they may represent platform-based payment classifications rather than conventional payment instruments.
 
 </details>
 
 <details>
-<summary><strong>3.8 Customer Purchasing Behavior</summary></strong>
+<summary><strong>❓ 3.8 Customer Purchasing Behavior</summary></strong>
 
-**Business Objective**
+**📌 Business Objective**
 
 Explore transaction basket sizes, product variety, and frequently purchased product combinations.
 
-**SQL Query --- Basket Size Distribution**
+**⛁ SQL Query --- Basket Size Distribution**
 
 ``` sql
 SELECT
@@ -427,7 +428,7 @@ FROM (
 GROUP BY basket_size
 ORDER BY basket_size;
 ```
-**Query Result**
+**📋 Query Result**
 | Basket Size (Items) | Transaction Share (%) |
 |---:|---:|
 | 1 | 40.44 |
@@ -438,7 +439,7 @@ ORDER BY basket_size;
 | 6 | 0.29 |
 | 7 | 0.07 |
 
-**SQL Query --- Single-Item vs Multi-Item Transactions**
+**⛁ SQL Query --- Single-Item vs Multi-Item Transactions**
 
 ``` sql
 SELECT
@@ -459,13 +460,13 @@ FROM (
 GROUP BY basket_category
 ORDER BY total_transaction DESC;
 ```
-**Query Result**
+**📋 Query Result**
 | Basket Category | Total Transactions | Transaction Share (%) |
 |:---|---:|---:|
 | Multi-Item | 813 | 59.56 |
 | Single-Item | 552 | 40.44 |
 
-**SQL Query --- Average Product Variety per Transaction**
+**⛁ SQL Query --- Average Product Variety per Transaction**
 
 ``` sql
 SELECT
@@ -480,13 +481,13 @@ FROM (
 ) AS basket;
 ```
 
-**Query Result**
+**📋 Query Result**
 | Average Product Variety |
 |---:|
 | 1.66 |
 
 
-**SQL Query --- Product Combination Analysis**
+**⛁ SQL Query --- Product Combination Analysis**
 
 ``` sql
 SELECT
@@ -509,7 +510,7 @@ GROUP BY m1.item_name, m2.item_name
 ORDER BY total_transaction DESC;
 ```
 
-**Query Results**
+**📋 Query Results**
 
 | Product 1 | Product 2 | Total Transactions |
 |:---|:---|---:|
@@ -521,17 +522,17 @@ ORDER BY total_transaction DESC;
 
 The table shows the five most frequent combinations from the query output. The SQL query itself does not limit the result to five rows.
 
-**Analysis**
+**📈 Analysis**
 
 Multi-item transactions represented 59.56% of orders, while single-item transactions accounted for 40.44%. The average transaction contained 1.66 distinct products. Arja and Narika were the most frequent product combination (44 transactions). Because the dataset has no customer identifier, the analysis cannot measure retention, repeat-purchase frequency, or customer lifetime value.
 
-**Data Limitation**
+**ℹ️ Data Limitation**
 
 The dataset does not contain a customer identifier (`customer_id`). Therefore, this analysis focuses on transaction-level purchasing behavior and cannot measure customer retention, repeat purchase frequency, or customer lifetime value (CLV).
 
 </details>
 
-## 4. Key Findings
+## 🔎 4. Key Findings
 
 <details><summary><Strong>1.Revenue Performance Is More Volatile Than Average Transaction Value</summary></strong>
 
