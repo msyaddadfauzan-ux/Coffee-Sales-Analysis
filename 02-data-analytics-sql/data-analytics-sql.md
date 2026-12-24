@@ -572,76 +572,50 @@ The difference between these two measures indicates that transactions can contai
 
 </details>
 
-Overall, Rumwala Coffee's business performance is strongly supported by its Signature Coffee category, particularly its milk coffee products, while offline transactions remain the largest source of revenue. The analysis also highlights opportunities to improve sales through online channels, product cross-selling, and better alignment of operational resources with peak sales periods.
+The analysis reveals that Rumwala Coffee's revenue performance is characterized by fluctuating monthly sales despite relatively stable average transaction values, suggesting that transaction volume may play an important role in revenue variation. Revenue is highly concentrated in the Signature Coffee category, which contributes 71.5% of total sales, with its six leading variants collectively forming the core revenue drivers rather than relying on a single dominant product. Meanwhile, online channels account for approximately 43.9% of revenue, and differences in leading products across GoFood, ShopeeFood, and offline sales indicate distinct channel-level purchasing patterns. Sales activity is concentrated in the evening, particularly between 18:00 and 21:00, while differences between daily revenue and average transaction value highlight the importance of distinguishing sales volume from spending per transaction. Finally, although multi-item purchases represent 59.56% of transactions, most baskets contain only one to three items, with an average of 1.66 distinct products per transaction. Overall, these findings indicate opportunities to strengthen core product availability, optimize channel-specific strategies, align operational resources with peak demand, and encourage broader product combinations.
 
-## 6. Business Recommendations
+## 5. Business Recommendations
 
-Based on the analysis findings, the following recommendations are proposed to improve sales performance, strengthen product positioning, and optimize business operations.
+Based on the analysis, several recommendations can be considered to improve Rumwala Coffee's sales performance and operational effectiveness:
 
-### 1. Strengthen Signature Coffee as the Core Product Category
+### 1. Prioritize Core Product Availability
 
-Signature Coffee contributes 71.5% of total revenue, making it the primary driver of business performance.
+Maintain sufficient inventory and consistent product quality for the six leading Signature Coffee variants, which collectively contribute 71.5% of total revenue. These products should receive priority in inventory planning and daily preparation to minimize the risk of stockouts.
 
-**Recommendations:**
-- Maintain consistent product quality and availability across all Signature Coffee variants.
-- Prioritize inventory planning for high-performing products such as Kopi Susu Ragnala, Narika, and Aksara.
-- Use the most popular Signature Coffee products as the main focus of promotional campaigns.
+### 2. Develop Channel-Specific Sales Strategies
 
-### 2. Develop Cross-Selling Strategies
+Since online channels contribute approximately 43.9% of total revenue, Rumwala Coffee can strengthen its digital sales presence through platform-specific promotions and product offerings. Differences in leading products across GoFood, ShopeeFood, and offline transactions can serve as a starting point for tailoring these strategies.
 
-Multi-item transactions account for 59.56% of total transactions, while the average product variety is 1.66 products per transaction.
+### 3. Align Operational Resources with Peak Hours
 
-**Recommendations:**
-- Introduce product recommendations during ordering to encourage customers to add complementary items.
-- Use frequently purchased combinations, such as Kopi Susu Arja and Kopi Susu Narika, as references for promotional offers.
-- Encourage customers who purchase a single item to explore other menu options through targeted recommendations.
+Allocate staff, ingredients, and preparation capacity according to observed sales patterns, particularly between 18:00 and 21:00, when revenue contribution is highest. This may help maintain service efficiency and reduce potential delays during peak demand.
 
-### 3. Optimize Online Sales Channels
+### 4. Encourage Multi-Item Purchases
 
-Online channels collectively contribute approximately 43.9% of total revenue, indicating their significant role alongside offline sales.
+Although 59.56% of transactions already contain multiple items, 40.44% consist of only one item. Rumwala Coffee could experiment with complementary product recommendations, add-on offers, or selected product combinations to encourage customers to purchase more items per transaction.
 
-**Recommendations:**
-- Maintain product availability and service quality across GoFood and ShopeeFood.
-- Evaluate promotional activities on each platform based on transaction volume and revenue contribution.
-- Prioritize high-performing products within each platform's promotional listings, based on channel-specific sales performance.
+### 5. Monitor Monthly Sales Performance
 
-### 4. Align Operational Resources with Peak Sales Periods
+Monthly revenue fluctuates considerably while average transaction value remains relatively stable. Therefore, monitoring transaction volume alongside revenue and AOV can help identify changes in sales activity earlier and support more informed operational and promotional decisions.Monthly revenue fluctuates throughout the observation period, indicating the importance of continuous performance monitoring.
 
-Sales activity is concentrated between 18:00 and 21:00, while Sunday records the highest transaction volume and revenue.
-
-**Recommendations:**
-- Ensure sufficient staffing, ingredients, and packaging supplies during peak evening hours.
-- Prepare inventory and operational resources ahead of Sundays to accommodate higher customer demand.
-- Review operational capacity during lower-activity periods to improve resource allocation.
-
-### 5. Improve Sales Monitoring and Performance Evaluation
-
-Monthly revenue fluctuates throughout the observation period, indicating the importance of continuous performance monitoring.
-
-**Recommendations:**
-- Monitor monthly revenue, transaction volume, and Average Order Value (AOV) to identify changes in business performance.
-- Evaluate promotional campaigns by comparing sales performance before and after implementation.
-- Track product and sales channel performance regularly to support inventory planning and business decisions.
-
-Overall, these recommendations aim to strengthen Rumwala Coffee's existing revenue drivers while identifying opportunities to increase transaction value, improve channel performance, and optimize daily operations.
+These recommendations should be treated as opportunities for further testing rather than guaranteed outcomes. Their effectiveness can be evaluated through subsequent sales monitoring and comparison against the current performance baseline.
 
 ## 7. Limitations & Considerations
 
--   The dataset covers January to November 2026 and does not represent a
-    complete calendar year.
--   Eight transactions have missing order times and are excluded from
-    hourly analysis.
--   The absence of customer identifiers limits customer-level behavioral
-    analysis.
--   Payment method classifications require careful interpretation
-    because delivery platforms also appear in the field.
--   Business recommendations are limited to patterns observable within
-    the available transaction data.
+- The dataset covers January to November 2026 and does not represent a
+  complete calendar year.
+- Eight transactions have missing order times and are excluded from
+  hourly analysis.
+- The absence of customer identifiers limits customer-level behavioral
+  analysis.
+- Payment method classifications require careful interpretation
+  because delivery platforms also appear in the field.
+- Business recommendations are limited to patterns observable within
+  the available transaction data.
 
 ## 8. Tools & Technologies
 
 -   **PostgreSQL:** Database querying, data aggregations, transformation and analysis.
--   **GitHub:** Project documentation and version control.
 
 ## 9. Project Files
 
