@@ -21,8 +21,8 @@ The analysis uses three datasets:
 | Dataset | Description | Records |
 |---|---|---:|
 | [orders](../01-data-cleaning/data/cleaning/orders%28clean%29.csv) | Transaction-level data, including order date, time, sales, channel, payment method, and total_amount | 1,365 |
-| [order_details](./data/cleaning/order_details%28clean%29.csv) | Transaction details contaiining  purchased products, quantities, unit prices, and subtotals. | 2,368 |
-| [master_menu](./data/cleaning/master_menu%28clean%29.csv) | Product references data containing menu names, categories, and default prices | 23 menu items |
+| [order_details](../01-data-cleaning/data/cleaning/order_details%28clean%29.csv) | Transaction details contaiining  purchased products, quantities, unit prices, and subtotals. | 2,368 |
+| [master_menu](../01-data-cleaning/data/cleaning/master_menu%28clean%29.csv) | Product references data containing menu names, categories, and default prices | 23 menu items |
 
 **Analysis Period:** January 1 -- November 30, 2026
 
