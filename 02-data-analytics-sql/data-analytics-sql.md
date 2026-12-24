@@ -632,6 +632,7 @@ These recommendations should be treated as opportunities for further testing rat
 
 -   [PDF (Indonesia)](./documentation/Portofolio_SQL_Rumwala_Coffee_Indonesia.pdf)
 -   [PDF (English)](./documentation/Portofolio_SQL_Rumwala_Coffee_English.pdf)
+-   [Query](./documentation/sql%20query.sql)
 
 ## 10. Author
 
