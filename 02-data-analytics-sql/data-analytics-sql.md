@@ -630,7 +630,7 @@ These recommendations should be treated as opportunities for further testing rat
 
 ## 🗂️ 9. Project Files
 
--   [PDF (Indonesia)](./documentation/Portofolio_SQL_Rumwala_Coffee%20%28Indonesia%29.pdf)
+-   [PDF (Indonesia)](./documentation/Portofolio_SQL_Rumwala_Coffee_Indonesia.pdf)
 
 ## 10. Author
 
