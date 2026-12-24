@@ -575,7 +575,7 @@ The difference between these two measures indicates that transactions can contai
 
 The analysis reveals that Rumwala Coffee's revenue performance is characterized by fluctuating monthly sales despite relatively stable average transaction values, suggesting that transaction volume may play an important role in revenue variation. Revenue is highly concentrated in the Signature Coffee category, which contributes 71.5% of total sales, with its six leading variants collectively forming the core revenue drivers rather than relying on a single dominant product. Meanwhile, online channels account for approximately 43.9% of revenue, and differences in leading products across GoFood, ShopeeFood, and offline sales indicate distinct channel-level purchasing patterns. Sales activity is concentrated in the evening, particularly between 18:00 and 21:00, while differences between daily revenue and average transaction value highlight the importance of distinguishing sales volume from spending per transaction. Finally, although multi-item purchases represent 59.56% of transactions, most baskets contain only one to three items, with an average of 1.66 distinct products per transaction. Overall, these findings indicate opportunities to strengthen core product availability, optimize channel-specific strategies, align operational resources with peak demand, and encourage broader product combinations.
 
-## 📝 5. Business Recommendations
+## 📑 5. Business Recommendations
 
 Based on the analysis, several recommendations can be considered to improve Rumwala Coffee's sales performance and operational effectiveness:
 
