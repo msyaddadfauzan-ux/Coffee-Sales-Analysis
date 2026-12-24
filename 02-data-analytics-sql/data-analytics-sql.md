@@ -579,25 +579,35 @@ The analysis reveals that Rumwala Coffee's revenue performance is characterized 
 
 Based on the analysis, several recommendations can be considered to improve Rumwala Coffee's sales performance and operational effectiveness:
 
-### 💡 1. Prioritize Core Product Availability
+<details><summary><strong>💡 1. Prioritize Core Product Availability</summary></strong>
 
 Maintain sufficient inventory and consistent product quality for the six leading Signature Coffee variants, which collectively contribute 71.5% of total revenue. These products should receive priority in inventory planning and daily preparation to minimize the risk of stockouts.
 
-### 💡 2. Develop Channel-Specific Sales Strategies
+</details>
+
+<details><summary>💡 2. Develop Channel-Specific Sales Strategies</summary></strong>
 
 Since online channels contribute approximately 43.9% of total revenue, Rumwala Coffee can strengthen its digital sales presence through platform-specific promotions and product offerings. Differences in leading products across GoFood, ShopeeFood, and offline transactions can serve as a starting point for tailoring these strategies.
 
-### 💡 3. Align Operational Resources with Peak Hours
+</details>
+
+<details><summary>💡 3. Align Operational Resources with Peak Hours</summary></strong>
 
 Allocate staff, ingredients, and preparation capacity according to observed sales patterns, particularly between 18:00 and 21:00, when revenue contribution is highest. This may help maintain service efficiency and reduce potential delays during peak demand.
 
-### 💡 4. Encourage Multi-Item Purchases
+</details>
+
+<details><summary>💡 4. Encourage Multi-Item Purchases</summary></strong>
 
 Although 59.56% of transactions already contain multiple items, 40.44% consist of only one item. Rumwala Coffee could experiment with complementary product recommendations, add-on offers, or selected product combinations to encourage customers to purchase more items per transaction.
 
-### 💡 5. Monitor Monthly Sales Performance
+</details>
+
+<details><summary>💡 5. Monitor Monthly Sales Performance</summary></strong>
 
 Monthly revenue fluctuates considerably while average transaction value remains relatively stable. Therefore, monitoring transaction volume alongside revenue and AOV can help identify changes in sales activity earlier and support more informed operational and promotional decisions.Monthly revenue fluctuates throughout the observation period, indicating the importance of continuous performance monitoring.
+
+</details>
 
 These recommendations should be treated as opportunities for further testing rather than guaranteed outcomes. Their effectiveness can be evaluated through subsequent sales monitoring and comparison against the current performance baseline.
 
