@@ -526,7 +526,7 @@ The table shows the five most frequent combinations from the query output. The S
 
 Multi-item transactions represented 59.56% of orders, while single-item transactions accounted for 40.44%. The average transaction contained 1.66 distinct products. Arja and Narika were the most frequent product combination (44 transactions). Because the dataset has no customer identifier, the analysis cannot measure retention, repeat-purchase frequency, or customer lifetime value.
 
-**ℹ️ Data Limitation**
+**⚠️ Data Limitation**
 
 The dataset does not contain a customer identifier (`customer_id`). Therefore, this analysis focuses on transaction-level purchasing behavior and cannot measure customer retention, repeat purchase frequency, or customer lifetime value (CLV).
 
@@ -534,7 +534,7 @@ The dataset does not contain a customer identifier (`customer_id`). Therefore, t
 
 ## 🔎 4. Key Findings
 
-<details><summary><Strong>1.Revenue Performance Is More Volatile Than Average Transaction Value</summary></strong>
+<details><summary><Strong>📝 1.Revenue Performance Is More Volatile Than Average Transaction Value</summary></strong>
 
 Monthly revenue fluctuated considerably throughout the observation period, ranging from Rp3.94 million in March to Rp6.34 million in January. In contrast, monthly Average Order Value (AOV) remained within a relatively narrower range of approximately Rp37,884 to Rp41,776.
 
@@ -542,7 +542,7 @@ This contrast suggests that changes in monthly revenue may be more closely assoc
 
 </details>
 
-<details><summary><strong>2. Revenue Depends Heavily on a Cohesive Group of Signature Coffee Products</summary></strong>
+<details><summary><strong>📝 2. Revenue Depends Heavily on a Cohesive Group of Signature Coffee Products</summary></strong>
 
 Signature Coffee generated 71.5% of total revenue, demonstrating a strong dependence on this category. More notably, its six variants collectively accounted for 71.53% of revenue, with individual contributions ranging from 10.43% to 12.82%.
 
@@ -550,7 +550,7 @@ Although Kopi Susu Ragnala generated the highest individual product revenue (Rp7
 
 </details>
 
-<details><summary><strong>3. Sales Channel Performance</summary></strong>
+<details><summary><strong>📝 3. Sales Channel Performance</summary></strong>
 
 Offline transactions contributed 56.0% of total revenue, while GoFood and ShopeeFood collectively accounted for approximately 43.9%. This indicates that online platforms already represent a substantial sales channel rather than merely an additional source of transactions.
 
@@ -558,7 +558,7 @@ The leading products also differ across channels: Kopi Susu Mojang ranked first 
 
 </details>
 
-<details><summary></strong>4. Customer Purchasing Behavior</summary></strong>
+<details><summary></strong>📝 4. Customer Purchasing Behavior</summary></strong>
     
 The 18:00–21:00 period generated 45.0% of hourly revenue, with 19:00 alone contributing 12.5%. This concentration identifies the evening period as a critical operational window for sales activity.
 
@@ -566,7 +566,7 @@ Sunday recorded the highest total revenue and transaction count among the days o
 
 </details>
 
-<details><summary><strong>5. Sales Time Patterns Sales</summary></strong>
+<details><summary><strong>📝 5. Sales Time Patterns Sales</summary></strong>
 Multi-item transactions represented 59.56% of all orders, compared with 40.44% for single-item transactions. Nevertheless, approximately 90.55% of transactions contained between one and three items. The average basket contained 1.98 items, while the average number of distinct products per transaction was lower at 1.66.
 
 The difference between these two measures indicates that transactions can contain multiple units without necessarily involving an equally large variety of products. Furthermore, the most frequent product combination, Kopi Susu Arja and Kopi Susu Narika, appeared in only 44 transactions. This suggests that although multi-item purchasing is common, no single product combination dominates customer baskets. There may therefore be opportunities to encourage broader product combinations through cross-selling, although the available data does not establish why customers choose particular combinations.
@@ -575,33 +575,33 @@ The difference between these two measures indicates that transactions can contai
 
 The analysis reveals that Rumwala Coffee's revenue performance is characterized by fluctuating monthly sales despite relatively stable average transaction values, suggesting that transaction volume may play an important role in revenue variation. Revenue is highly concentrated in the Signature Coffee category, which contributes 71.5% of total sales, with its six leading variants collectively forming the core revenue drivers rather than relying on a single dominant product. Meanwhile, online channels account for approximately 43.9% of revenue, and differences in leading products across GoFood, ShopeeFood, and offline sales indicate distinct channel-level purchasing patterns. Sales activity is concentrated in the evening, particularly between 18:00 and 21:00, while differences between daily revenue and average transaction value highlight the importance of distinguishing sales volume from spending per transaction. Finally, although multi-item purchases represent 59.56% of transactions, most baskets contain only one to three items, with an average of 1.66 distinct products per transaction. Overall, these findings indicate opportunities to strengthen core product availability, optimize channel-specific strategies, align operational resources with peak demand, and encourage broader product combinations.
 
-## 5. Business Recommendations
+## 📝 5. Business Recommendations
 
 Based on the analysis, several recommendations can be considered to improve Rumwala Coffee's sales performance and operational effectiveness:
 
-### 1. Prioritize Core Product Availability
+### 💡 1. Prioritize Core Product Availability
 
 Maintain sufficient inventory and consistent product quality for the six leading Signature Coffee variants, which collectively contribute 71.5% of total revenue. These products should receive priority in inventory planning and daily preparation to minimize the risk of stockouts.
 
-### 2. Develop Channel-Specific Sales Strategies
+### 💡 2. Develop Channel-Specific Sales Strategies
 
 Since online channels contribute approximately 43.9% of total revenue, Rumwala Coffee can strengthen its digital sales presence through platform-specific promotions and product offerings. Differences in leading products across GoFood, ShopeeFood, and offline transactions can serve as a starting point for tailoring these strategies.
 
-### 3. Align Operational Resources with Peak Hours
+### 💡 3. Align Operational Resources with Peak Hours
 
 Allocate staff, ingredients, and preparation capacity according to observed sales patterns, particularly between 18:00 and 21:00, when revenue contribution is highest. This may help maintain service efficiency and reduce potential delays during peak demand.
 
-### 4. Encourage Multi-Item Purchases
+### 💡 4. Encourage Multi-Item Purchases
 
 Although 59.56% of transactions already contain multiple items, 40.44% consist of only one item. Rumwala Coffee could experiment with complementary product recommendations, add-on offers, or selected product combinations to encourage customers to purchase more items per transaction.
 
-### 5. Monitor Monthly Sales Performance
+### 💡 5. Monitor Monthly Sales Performance
 
 Monthly revenue fluctuates considerably while average transaction value remains relatively stable. Therefore, monitoring transaction volume alongside revenue and AOV can help identify changes in sales activity earlier and support more informed operational and promotional decisions.Monthly revenue fluctuates throughout the observation period, indicating the importance of continuous performance monitoring.
 
 These recommendations should be treated as opportunities for further testing rather than guaranteed outcomes. Their effectiveness can be evaluated through subsequent sales monitoring and comparison against the current performance baseline.
 
-## 7. Limitations & Considerations
+## ⚠️ 7. Limitations & Considerations
 
 - The dataset covers January to November 2026 and does not represent a
   complete calendar year.
@@ -614,11 +614,11 @@ These recommendations should be treated as opportunities for further testing rat
 - Business recommendations are limited to patterns observable within
   the available transaction data.
 
-## 8. Tools & Technologies
+## ⛃ 8. Tools & Technologies
 
 -   **PostgreSQL:** Database querying, data aggregations, transformation and analysis.
 
-## 9. Project Files
+## 🗂️ 9. Project Files
 
 -   [SQL Queries](./sql%20query.sql)
 
