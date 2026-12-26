@@ -105,6 +105,6 @@ These are suggestions to test, based on sales data only (no cost or margin data)
  
 | Version | Access | Notes |
 |---|---|---|
-| `Power BI report (.pbix)` | [Download](powerbi/rumwala.pbix) | Open with Power BI Desktop |
-| `PDF export` | [View PDF](reports/rumwala_dashboard.pdf) | No software needed |
+| `Power BI report (.pbix)` | [Download](./files/rumwala.pbix) | Open with Power BI Desktop |
+| `PDF export` | [View PDF](./files/rumwala.pdf) | No software needed |
 | `Data Studio` | [Open interactive dashboard](PASTE_DATA_STUDIO_LINK_HERE) | Runs in the browser |
