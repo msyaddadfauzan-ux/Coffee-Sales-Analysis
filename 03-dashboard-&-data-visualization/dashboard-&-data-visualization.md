@@ -71,7 +71,7 @@ The charts below were generated from the CSV data to highlight the main findings
  
 January recorded the most transactions (157), while March and June were the lowest (104 each).
  
-![Monthly transactions](images/monthly_transactions.png)
+![Monthly transactions](./images/monthly%20revenue%20trend.png)
  
 Evenings are the busiest period: 17:00–21:59 accounts for about 53% of timed orders, peaking at 19:00. Sunday leads all days with 278 transactions (20%).
  
