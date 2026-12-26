@@ -101,3 +101,10 @@ These are suggestions to test, based on sales data only (no cost or margin data)
 3. Review V60 and Japanese: check preparation cost and margin before promoting or removing them.
 4. Trial off-peak promotions before 14:00.
  
+## Project Files and Live Dashboard
+ 
+| Version | Access | Notes |
+|---|---|---|
+| `Power BI report (.pbix)` | [Download](powerbi/rumwala.pbix) | Open with Power BI Desktop |
+| `PDF export` | [View PDF](reports/rumwala_dashboard.pdf) | No software needed |
+| `Data Studio` | [Open interactive dashboard](PASTE_DATA_STUDIO_LINK_HERE) | Runs in the browser |
