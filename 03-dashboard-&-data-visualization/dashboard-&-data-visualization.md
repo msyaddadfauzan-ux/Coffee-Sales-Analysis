@@ -101,26 +101,3 @@ These are suggestions to test, based on sales data only (no cost or margin data)
 3. Review V60 and Japanese: check preparation cost and margin before promoting or removing them.
 4. Trial off-peak promotions before 14:00.
  
-## Repository Structure
- 
-```
-├── data/        Source CSV files
-├── sql/         Schema, import and validation scripts
-├── powerbi/     Power BI report (.pbix) and DAX documentation
-└── images/      Charts and screenshots
-```
- 
-## How to Reproduce
- 
-1. Create the database and load the data from the repository root:
- 
-```bash
-createdb rumwala
-psql -d rumwala -f sql/01_schema.sql
-psql -d rumwala -f sql/02_import.sql
-psql -d rumwala -f sql/03_validation.sql
-```
- 
-2. Open `powerbi/rumwala.pbix` in Power BI Desktop.
-3. The report connects to `localhost:5432`, database `rumwala`. Change this under **Transform data → Data source settings** if needed, then refresh.
- 
