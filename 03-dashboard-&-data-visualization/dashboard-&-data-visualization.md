@@ -76,14 +76,14 @@ Evenings are the busiest period: 17:00–21:59 accounts for about 53% of timed o
 ![Transactions by hour](./images/transaction%20by%20hour.jpg)
  
 ### Products
- 
+
 - **Signature Coffee** generates 71.5% of revenue. Its six Kopi Susu variants account for 66% of units sold.
+  ![Revenue by category](./images/revenue%20by%20category.jpg)
 - **Kopi Susu Narika** sells the most units (317), while **Kopi Susu Ragnala** earns the most revenue (Rp7,056,000).
+  ![Top products](./images/top%2010%20best%20selling%20products.jpg)
 - **V60** (14 units) and **Japanese** (17 units) are the slowest sellers.
- 
-![Top products](./images/top%2010%20best%20selling%20products.jpg)
-![Lowest selling products](./images/lowest%20selling%20products.jpg)
- 
+  ![Lowest selling products](./images/lowest%20selling%20products.jpg)
+
 ### Channels
  
 | Channel | Transactions | Revenue | Share |
