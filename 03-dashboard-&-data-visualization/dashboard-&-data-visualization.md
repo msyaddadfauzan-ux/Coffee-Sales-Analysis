@@ -69,13 +69,13 @@ The charts below were generated from the CSV data to highlight the main findings
  
 ### Demand
  
-January recorded the most transactions (157), while March and June were the lowest (104 each).
+January was the strongest month, with the highest revenue (Rp6,343,000) and the most transactions (157). Revenue was lowest in March (Rp3,940,000).
  
 ![Monthly transactions](./images/monthly%20revenue%20trend.jpg)
  
 Evenings are the busiest period: 17:00–21:59 accounts for about 53% of timed orders, peaking at 19:00. Sunday leads all days with 278 transactions (20%).
  
-![Transactions by hour](images/transactions_by_hour.png)
+![Transactions by hour](./images/monthly/transactions%20by%20hour.jpg)
  
 ### Products
  
