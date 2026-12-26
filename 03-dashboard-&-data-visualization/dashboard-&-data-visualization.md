@@ -2,7 +2,7 @@
  
 An end-to-end sales analysis for Rumwala, from raw CSV files to an interactive Power BI report, using PostgreSQL as the data source.
  
-**Tools:** PostgreSQL · SQL · Power Query · DAX · Power BI
+**Tools:** PostgreSQL · DAX · Power BI
  
 ## Project Overview
  
