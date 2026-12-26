@@ -47,11 +47,6 @@ erDiagram
 **Data quality:** order totals match the sum of their lines, and every line links to a valid order and menu item. Order time is missing in 8 orders and payment method in 3.
  
 ## Dashboard
- 
-<!-- Add Power BI screenshots to the images folder, then remove these comment markers.
-![Sales overview](images/dashboard_overview.png)
-![Product performance](images/dashboard_products.png)
--->
 
 ![Monthly Performance](./images/Business%20Performance%20Dashboard.jpg)
  
@@ -86,7 +81,8 @@ Evenings are the busiest period: 17:00–21:59 accounts for about 53% of timed o
 - **Kopi Susu Narika** sells the most units (317), while **Kopi Susu Ragnala** earns the most revenue (Rp7,056,000).
 - **V60** (14 units) and **Japanese** (17 units) are the slowest sellers.
  
-![Top products](images/top_products.png)
+![Top products](./images/top%2010%20best%20selling%20products.jpg)
+![Lowest selling products](./images/lowest%20selling%20products.jpg)
  
 ### Channels
  
