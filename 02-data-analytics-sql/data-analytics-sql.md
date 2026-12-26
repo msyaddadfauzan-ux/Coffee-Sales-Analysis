@@ -26,6 +26,12 @@ The analysis uses three datasets:
 
 **Analysis Period:** January 1 -- November 30, 2026
 
+```mermaid
+erDiagram
+    orders ||--o{ order_details : contains
+    master_menu ||--o{ order_details : "is sold in"
+```
+
 ## 🗂️ 3. Business Questions & SQL Analysis
 
 Each section below presents the business objective, the SQL query used, its result, and a concise interpretation.
