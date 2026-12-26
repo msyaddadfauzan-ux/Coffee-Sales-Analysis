@@ -26,9 +26,14 @@ A Power BI dashboard that tracks business and product performance for Rumwala, *
 - Revenue peaked in January (IDR 6.34 million) and was lowest in March (IDR 3.94 million).
 - V60 and Japanese (Manual Brew) are among the weakest sellers.
 
-![Monthly revenue](images/monthly_revenue.png)
-![Top 10 products](images/top10_products.png)
-![Transactions by hour](images/peak_hours.png)
+**Monthly Revenue Trend**
+<img width="940" height="280" alt="monthly revenue trend" src="https://github.com/user-attachments/assets/c3ace153-ab4c-46fe-a1d2-dd43c7bc3f2c" />
+
+**Top 10 Best-Seeling Products**
+<img width="478" height="252" alt="top 10 best selling products" src="https://github.com/user-attachments/assets/0e66ffd5-86bd-4096-93be-3d3d3ee15258" />
+
+**Busiest Hours**
+<img width="501" height="286" alt="transaction by hour" src="https://github.com/user-attachments/assets/7856e957-98c0-4901-8a3f-ac0a695fdc70" />
 
 *These charts were recreated from the data model for this README; they are not dashboard screenshots.*
 
