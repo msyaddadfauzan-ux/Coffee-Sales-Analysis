@@ -52,9 +52,12 @@ erDiagram
 ![Sales overview](images/dashboard_overview.png)
 ![Product performance](images/dashboard_products.png)
 -->
+
+![Monthly transactions](./images/Business%20Performance%20Dashboardjpg)
  
-**Sales overview:** KPI cards, monthly trend, transactions by hour, items sold by day and revenue by order type, with date, channel and payment filters.
- 
+**Business Performance Dashboard:** KPI cards, monthly trend, transactions by hour, items sold by day and revenue by order type, with date, channel and payment filters.
+
+![Product performance](.images/Product%20Performance.jpg)
 **Product performance:** best and lowest sellers, revenue by category, monthly category trend, category mix by channel and a detailed menu table.
  
 ## Key Metrics
