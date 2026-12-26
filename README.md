@@ -40,7 +40,7 @@ Projects focused on presenting analytical findings through dashboards, KPI monit
 **Tools:** Power BI, Microsoft Excel
 
 ### Projects
-- [View Project](./03-dashboard-&-data-visualization/readme.md)
+- [View Project](./03-dashboard-&-data-visualization/dashboard-&-data-visualization.md)
 
 </details>
 
