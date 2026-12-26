@@ -75,7 +75,7 @@ January was the strongest month, with the highest revenue (Rp6,343,000) and the 
  
 Evenings are the busiest period: 17:00–21:59 accounts for about 53% of timed orders, peaking at 19:00. Sunday leads all days with 278 transactions (20%).
  
-![Transactions by hour](./images/monthly/transactions%20by%20hour.jpg)
+![Transactions by hour](./images/transaction%20by%20hour.jpg)
  
 ### Products
  
