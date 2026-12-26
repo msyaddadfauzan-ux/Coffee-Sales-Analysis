@@ -32,11 +32,11 @@ flowchart LR
  
 Period: **1 January – 30 November 2026**. Currency: Indonesian Rupiah (IDR).
  
-| Table | Rows | Description |
-|---|---|---|
-| `orders` | 1,365 | One row per transaction: date, time, total, payment method, channel |
-| `order_details` | 2,368 | One row per item line: quantity, unit price, subtotal |
-| `master_menu` | 23 | Menu items with category and default price |
+| Dataset | Description | Records |
+|---|---|---:|
+| [orders](../01-data-cleaning/data/cleaning/orders%28clean%29.csv) | Transaction-level data, including order date, time, sales, channel, payment method, and total_amount | 1,365 |
+| [order_details](../01-data-cleaning/data/cleaning/order_details%28clean%29.csv) | Transaction details contaiining  purchased products, quantities, unit prices, and subtotals. | 2,368 |
+| [master_menu](../01-data-cleaning/data/cleaning/master_menu%28clean%29.csv) | Product references data containing menu names, categories, and default prices | 23 menu items |
  
 ```mermaid
 erDiagram
